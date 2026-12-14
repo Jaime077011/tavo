@@ -1,0 +1,996 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Tavo šypsena | Oaklines</title>
+<link rel="icon" href="img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0B3A7A;--ink2:#08285A;--cy:#1EB4EC;--hi:#21CDC0;--hi2:#BFF1EC;--tx:#1B2A44;--mu:#5E6E88;--rule:#D5DEE9;--tint:#F3F6FA;--red:#D93A3F;--d:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;--b:"Instrument Sans","Segoe UI",system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:auto;scrollbar-color:var(--ink) #fff}
+html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!important}.lenis.lenis-stopped{overflow:clip}
+body{font-family:var(--b);color:var(--tx);background:#fff;line-height:1.55;font-size:17px;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4{font-family:var(--d);color:var(--ink);font-weight:700;line-height:1.02;letter-spacing:-.035em}
+a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer;border:0;background:none;color:inherit;text-align:inherit}
+img{max-width:100%;display:block}
+:focus-visible{outline:3px solid var(--cy);outline-offset:2px}
+.wrap{max-width:1320px;margin:0 auto;padding:0 36px}
+.demo{background:var(--tint);color:var(--mu);font-size:13px;text-align:center;padding:7px 14px;border-bottom:1px solid var(--rule)}
+.num{font-family:var(--d);font-variant-numeric:tabular-nums lining-nums}
+/* header */
+header{position:sticky;top:0;z-index:40;background:#fff;border-bottom:1px solid var(--rule)}
+.hd{display:flex;align-items:center;gap:30px;height:74px}
+.logo img{height:44px;width:auto}
+nav.top{display:flex;gap:28px;margin-right:auto;margin-left:14px}
+nav.top a{font-weight:500;font-size:16px;color:var(--ink);padding:4px 0;border-bottom:2px solid transparent}
+nav.top a:hover{border-color:var(--hi)}
+.hr{display:flex;align-items:center;gap:18px}
+.tel{font-family:var(--d);font-weight:700;color:var(--ink);font-size:18px;white-space:nowrap;letter-spacing:-.02em}
+.tel svg{display:none}
+.lg,.mv{font-weight:500;font-size:15px;color:var(--ink);border-bottom:2px solid var(--rule);padding:2px 0}
+.lg:hover,.mv:hover{border-color:var(--ink)}
+.mv b{font-family:var(--d);background:var(--hi);color:var(--ink);font-size:13px;min-width:20px;height:20px;border-radius:10px;display:inline-grid;place-items:center;margin-left:6px;padding:0 5px}
+.mv b:empty{display:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--ink);color:#fff;font-family:var(--b);font-weight:600;font-size:16px;padding:15px 24px;border-radius:6px;transition:background .15s;white-space:nowrap;border:2px solid var(--ink)}
+.btn:hover{background:var(--ink2);border-color:var(--ink2)}
+.btn svg{display:none}
+.btn.ghost{background:#fff;color:var(--ink)}.btn.ghost:hover{background:var(--hi);border-color:var(--ink)}
+.btn.hi{background:var(--hi);color:var(--ink);border-color:var(--hi)}.btn.hi:hover{background:#fff;border-color:#fff}
+.btn.sm{padding:10px 16px;font-size:15px}.btn.full{width:100%}
+.btn[disabled]{opacity:.35;pointer-events:none}
+/* hero */
+.hero{padding:64px 0 0}
+.ht{display:grid;grid-template-columns:1.5fr 1fr;gap:60px;align-items:end;margin-bottom:54px}
+.hero h1{font-size:clamp(46px,7.2vw,112px);font-weight:800;letter-spacing:-.05em;line-height:.92;text-wrap:balance}
+.hs p{font-size:19px;color:var(--mu);margin-bottom:22px;max-width:420px}
+.acts{display:flex;gap:22px;flex-wrap:wrap;align-items:center}
+.tl{font-family:var(--d);font-weight:700;font-size:24px;color:var(--ink);letter-spacing:-.03em;border-bottom:3px solid var(--hi)}
+/* the day board */
+.board{border-top:3px solid var(--ink)}
+.bh{display:flex;align-items:baseline;justify-content:space-between;gap:20px;padding:18px 0 14px;flex-wrap:wrap}
+.bh h2{font-size:clamp(24px,2.6vw,36px)}
+.bnow{font-size:16px;color:var(--mu)}.bnow b{color:var(--ink);font-family:var(--d);font-size:19px}
+.tabs{display:flex;gap:0;border-bottom:1px solid var(--rule);margin-bottom:0;overflow-x:auto;scrollbar-width:none}
+.tabs button{padding:12px 20px 11px;font-weight:500;color:var(--mu);border-bottom:3px solid transparent;margin-bottom:-1px;white-space:nowrap}
+.tabs button b{font-family:var(--d);color:var(--ink);font-size:17px;margin-right:6px}
+.tabs button.on{border-color:var(--ink);color:var(--ink);background:var(--tint)}
+.tabs button:hover{color:var(--ink)}
+.bsc{overflow-x:auto;scrollbar-width:thin}
+.bg{position:relative;min-width:900px;--dc:250px}
+.scale{display:grid;grid-template-columns:var(--dc) 1fr;height:34px;align-items:end}
+.scale div{position:relative;height:100%}
+.scale span{position:absolute;bottom:6px;transform:translateX(-50%);font-family:var(--d);font-size:14px;color:var(--mu);font-variant-numeric:tabular-nums}
+.br{display:grid;grid-template-columns:var(--dc) 1fr;border-top:1px solid var(--rule);min-height:124px}
+.br:last-of-type{border-bottom:1px solid var(--rule)}
+.bdr{display:flex;gap:16px;align-items:center;padding:14px 14px 14px 0}
+.bdr img{width:76px;height:96px;object-fit:cover;object-position:50% 12%;border-radius:999px 999px 6px 6px;flex:none;background:var(--tint)}
+.bdr b{font-family:var(--d);font-size:20px;color:var(--ink);letter-spacing:-.03em;display:block;line-height:1.1}
+.bdr small{font-size:14px;color:var(--mu);display:block;margin-top:4px}
+.bdr small.fr{color:#0F7A4D;font-weight:600}
+.bt{display:grid;grid-template-columns:repeat(22,1fr);gap:3px;padding:16px 0;align-items:stretch}
+.c{display:block;border-radius:3px;min-height:92px;position:relative}
+.c.t{background:repeating-linear-gradient(135deg,#DDE5F0 0 5px,#EDF1F7 5px 10px)}
+.c.p{background:#F3F6FA}
+.c.l{background:transparent;border:1px dashed var(--rule)}
+.c.f{background:var(--hi);transition:transform .12s,background .12s;cursor:pointer}
+.c.f span{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%) rotate(-90deg);font-family:var(--d);font-weight:700;font-size:14px;color:var(--ink);font-variant-numeric:tabular-nums;white-space:nowrap}
+.c.f:hover{background:var(--ink);transform:scaleY(1.08)}.c.f:hover span{color:#fff}
+.board.anim .c{animation:grow .5s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--i)*16ms);transform-origin:bottom}
+@keyframes grow{from{transform:scaleY(0);opacity:0}}
+.nowl{position:absolute;top:26px;bottom:0;width:2px;background:var(--cy);z-index:2;pointer-events:none;transition:left 1s}
+.nowl:before{content:attr(data-t);position:absolute;top:-22px;left:50%;transform:translateX(-50%);background:var(--cy);color:#fff;font-family:var(--d);font-weight:700;font-size:13px;padding:2px 8px;border-radius:3px;white-space:nowrap}
+.leg{display:flex;gap:26px;padding:16px 0 0;font-size:14.5px;color:var(--mu);flex-wrap:wrap}
+.leg i{display:inline-block;width:22px;height:14px;border-radius:3px;margin-right:8px;vertical-align:-2px}
+.leg .f{background:var(--hi)}.leg .t{background:repeating-linear-gradient(135deg,#DDE5F0 0 5px,#EDF1F7 5px 10px)}.leg .l{border:1px dashed #AEBBCB}
+/* wait band */
+.band{background:var(--ink);color:#fff;margin-top:76px;padding:84px 0 70px}
+.say{font-family:var(--d);font-weight:700;font-size:clamp(38px,6.4vw,104px);letter-spacing:-.05em;line-height:.95;max-width:1100px;text-wrap:balance}
+.say b{color:var(--hi);font-weight:800}
+.say2{font-size:20px;color:#C5D4EA;margin-top:24px;max-width:760px}
+.say2 b{color:#fff;font-weight:600}
+.hrs{display:grid;grid-template-columns:repeat(12,1fr);gap:4px;align-items:end;height:150px;margin-top:56px;max-width:900px;border-bottom:1px solid rgba(255,255,255,.3)}
+.hrs div{background:rgba(255,255,255,.22);position:relative;border-radius:2px 2px 0 0}
+.hrs div.now{background:var(--hi)}
+.hrs div span{position:absolute;left:50%;bottom:-28px;transform:translateX(-50%);font-family:var(--d);font-size:14px;color:#C5D4EA}
+.hrs div.now span{color:var(--hi);font-weight:700}
+.hcap{margin-top:46px;font-size:15px;color:#C5D4EA;max-width:900px}
+.fine{font-size:13.5px;color:var(--mu);margin-top:14px;max-width:620px}
+.band .fine{color:#9FB4D4}
+/* sections */
+.sec{padding:96px 0}
+.sec>.wrap>h2,.sh2{font-size:clamp(34px,4.6vw,68px);font-weight:800;margin-bottom:10px}
+.lead2{font-size:18px;color:var(--mu);max-width:560px;margin-bottom:34px}
+/* price list */
+.pl{border-top:3px solid var(--ink)}
+.pr{display:grid;grid-template-columns:1.1fr 1.5fr 110px 120px 150px;gap:26px;align-items:center;padding:22px 14px 22px 0;border-bottom:1px solid var(--rule);width:100%;transition:background .12s,padding .12s}
+.pr:hover{background:var(--hi);padding-left:14px}
+.pr h3{font-size:25px}
+.pr p{font-size:15.5px;color:var(--mu)}.pr:hover p{color:var(--tx)}
+.pr .n1{font-family:var(--d);font-size:18px;color:var(--mu);font-variant-numeric:tabular-nums}
+.pr .n2{font-family:var(--d);font-weight:700;font-size:24px;color:var(--ink);font-variant-numeric:tabular-nums;letter-spacing:-.03em}
+.pr .n2 small{font-family:var(--b);font-weight:400;font-size:14px;color:var(--mu);letter-spacing:0}
+.pr .go{font-weight:600;color:var(--ink);border-bottom:2px solid var(--ink);justify-self:end;padding-bottom:1px}
+.plh{display:grid;grid-template-columns:1.1fr 1.5fr 110px 120px 150px;gap:26px;padding:12px 14px 12px 0;font-size:14px;color:var(--mu);border-bottom:1px solid var(--rule)}
+/* doctors + about */
+.tint{background:var(--tint)}
+.dgrid{display:grid;grid-template-columns:1fr 1fr;gap:0;border-top:3px solid var(--ink);margin-top:34px}
+.doc{display:grid;grid-template-columns:204px 1fr;gap:34px;padding:40px 40px 40px 0;align-items:start}
+.doc+.doc{border-left:1px solid var(--rule);padding-left:40px}
+.doc img{width:204px;height:264px;object-fit:cover;object-position:50% 8%;border-radius:999px 999px 8px 8px}
+.doc h3{font-size:clamp(30px,3vw,44px);font-weight:800;margin-bottom:6px}
+.doc .role{font-size:17px;color:var(--mu);margin-bottom:18px}
+.doc dl{margin-bottom:22px}
+.doc dl div{display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-bottom:1px solid var(--rule);font-size:16px}
+.doc dt{color:var(--mu)}.doc dd{font-family:var(--d);font-weight:700;color:var(--ink);font-variant-numeric:tabular-nums}
+.about{display:grid;grid-template-columns:1.15fr 1fr;gap:70px;align-items:start}
+.about h2{font-size:clamp(32px,4vw,58px);font-weight:800;text-wrap:balance}
+.about p{font-size:18.5px;margin-bottom:16px;max-width:560px}
+.about ul{list-style:none;margin:26px 0 0;border-top:1px solid var(--rule)}
+.about li{padding:12px 0;border-bottom:1px solid var(--rule);font-weight:500;color:var(--ink)}
+.ph4{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:64px}
+.ph4 img{aspect-ratio:1;object-fit:cover;width:100%;border-radius:6px}
+/* urgent */
+.urg{background:var(--hi);padding:64px 0}
+.urg .wrap{display:flex;justify-content:space-between;align-items:center;gap:40px;flex-wrap:wrap}
+.urg h2{font-size:clamp(38px,5.4vw,84px);font-weight:800}
+.urg p{font-size:18px;color:var(--ink);max-width:480px;margin-top:12px}
+/* contact */
+.ct{display:grid;grid-template-columns:1.1fr 1fr;gap:80px;align-items:start}
+.adr{font-family:var(--d);font-weight:800;font-size:clamp(34px,4.4vw,64px);letter-spacing:-.045em;line-height:1;color:var(--ink)}
+.adr a{border-bottom:4px solid var(--hi)}
+.ctl{margin-top:8px;color:var(--mu)}
+.hw{margin-top:40px;border-top:3px solid var(--ink);max-width:520px}
+.hw div{display:flex;justify-content:space-between;padding:11px 0;border-bottom:1px solid var(--rule);font-size:17px}
+.hw div b{font-family:var(--d);font-weight:700;color:var(--ink);font-variant-numeric:tabular-nums}
+.hw div.off{color:#9AA7BA}.hw div.off b{color:#9AA7BA;font-weight:500}
+.hw div.td{background:var(--hi);padding-left:12px;padding-right:12px;color:var(--ink);font-weight:600}
+.cf h3{font-size:30px;margin-bottom:22px}
+.field{margin-bottom:18px}
+.field label{display:block;font-size:14.5px;font-weight:500;color:var(--ink);margin-bottom:6px}
+.field input,.field textarea{width:100%;font:inherit;border:0;border-bottom:2px solid var(--ink);border-radius:0;padding:10px 0;background:transparent;color:var(--tx)}
+.field input:focus,.field textarea:focus{outline:0;border-color:var(--cy);background:var(--tint);padding-left:10px}
+.field.err input{border-color:var(--red)}.field em{display:none;color:var(--red);font-style:normal;font-size:14px;margin-top:5px}.field.err em{display:block}
+.f2{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.chk{display:flex;gap:12px;align-items:flex-start;font-size:15.5px;margin:10px 0;cursor:pointer}
+.chk input{width:20px;height:20px;accent-color:var(--ink);margin-top:2px;flex:none}
+.note{font-size:13.5px;color:var(--mu);margin-top:12px}
+/* footer */
+footer{background:var(--ink2);color:#B7C7E0;padding:56px 0 26px;font-size:16px}
+.fg{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:40px;margin-bottom:44px;align-items:start}
+.fbig{font-family:var(--d);font-weight:800;font-size:clamp(34px,5vw,72px);color:#fff;letter-spacing:-.05em;line-height:.92}
+footer h4{color:#fff;font-size:17px;margin-bottom:10px;letter-spacing:-.02em}
+footer a{display:block;padding:3px 0}footer a:hover{color:var(--hi)}
+.fb{border-top:1px solid rgba(255,255,255,.18);padding-top:18px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:14px}
+.fb b{color:#fff;font-weight:600}
+/* overlays */
+.ov{position:fixed;inset:0;background:rgba(8,40,90,.5);opacity:0;pointer-events:none;transition:opacity .2s;z-index:60}
+.ov.on{opacity:1;pointer-events:auto}
+.wz{position:fixed;z-index:70;inset:0;display:grid;place-items:center;padding:20px;pointer-events:none}
+.wzb{width:min(1060px,100%);background:#fff;border-radius:10px;display:grid;grid-template-columns:280px 1fr;overflow:hidden;box-shadow:14px 14px 0 rgba(8,40,90,.35);opacity:0;transform:translateY(16px);transition:opacity .2s,transform .25s cubic-bezier(.2,.8,.2,1);pointer-events:none;border:2px solid var(--ink)}
+.wz.on .wzb{opacity:1;transform:none;pointer-events:auto}
+.wzs{background:var(--ink);color:#fff;padding:30px 26px;display:flex;flex-direction:column;overflow:auto;max-height:min(770px,calc(100vh - 40px))}
+.wzs h3{color:#fff;font-size:26px;margin-bottom:22px}
+.stp{display:flex;gap:12px;align-items:baseline;padding:10px 0;color:#9FB4D4;font-size:16px;width:100%;border-bottom:1px solid rgba(255,255,255,.14)}
+.stp i{font-style:normal;font-family:var(--d);font-weight:700;width:22px;flex:none}
+.stp.on{color:#fff;font-weight:600}.stp.on i{color:var(--hi)}
+.stp.ok{color:#fff}.stp.ok i{color:var(--hi)}
+.stp[disabled]{cursor:default}
+.sum{margin-top:auto;padding-top:22px;font-size:15px}
+.sum div{display:flex;justify-content:space-between;gap:12px;padding:6px 0;border-top:1px solid rgba(255,255,255,.14)}.sum span{color:#9FB4D4}.sum b{color:#fff;font-weight:600;text-align:right}
+.wzm{display:flex;flex-direction:column;min-height:0;max-height:min(770px,calc(100vh - 40px))}
+.wzh{display:flex;justify-content:space-between;align-items:flex-start;padding:26px 32px 8px;gap:16px}
+.wzh h2{font-size:34px;font-weight:800}
+.x{width:38px;height:38px;border-radius:6px;font-size:26px;color:var(--ink);line-height:1;flex:none;border:2px solid var(--rule);display:grid;place-items:center}.x:hover{background:var(--hi);border-color:var(--ink)}
+.wzc{padding:12px 32px 22px;overflow:auto;flex:1}
+.wzf{padding:16px 32px 22px;border-top:1px solid var(--rule);display:flex;justify-content:space-between;gap:12px;align-items:center}
+.opt{display:grid;grid-template-columns:1fr 1fr;column-gap:26px;border-top:2px solid var(--ink)}
+.op{border-bottom:1px solid var(--rule);padding:14px 10px 14px 0;display:flex;gap:14px;align-items:center;width:100%;transition:background .1s,padding .1s}
+.op:hover{background:var(--hi2);padding-left:10px}
+.op.on{background:var(--hi);padding-left:10px}
+.op .si{display:none}
+.op b{display:block;font-family:var(--d);color:var(--ink);font-size:19px;line-height:1.15;letter-spacing:-.03em}
+.op small{color:var(--mu);font-size:14.5px}.op.on small{color:var(--tx)}
+.op img{width:52px;height:66px;border-radius:999px 999px 5px 5px;object-fit:cover;object-position:50% 12%;flex:none}
+.mo{font-family:var(--d);font-weight:700;color:var(--ink);margin:8px 0 10px;font-size:19px;letter-spacing:-.03em}
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:0;border-top:2px solid var(--ink);border-left:1px solid var(--rule)}
+.cal span{text-align:center;font-size:13.5px;color:var(--mu);padding:7px 0;border-right:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.day{height:58px;display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:var(--d);font-weight:700;color:var(--ink);font-size:19px;position:relative;border-right:1px solid var(--rule);border-bottom:1px solid var(--rule);font-variant-numeric:tabular-nums}
+.day small{font-family:var(--b);font-weight:500;font-size:11.5px;color:var(--mu);line-height:1}
+.day:hover{background:var(--hi2)}
+.day.on{background:var(--ink);color:#fff}.day.on small{color:var(--hi)}
+.day[disabled]{color:#C0CAD8;cursor:default;background:repeating-linear-gradient(135deg,#F3F6FA 0 5px,#fff 5px 10px);font-weight:500}.day[disabled] small{display:none}
+.day.td:not(.on){box-shadow:inset 0 -4px 0 var(--cy)}
+.tg{margin-top:18px}.tg h4{font-family:var(--b);font-size:14.5px;color:var(--mu);font-weight:500;margin-bottom:8px;letter-spacing:0}
+.tg h4 svg{display:none}
+.ts{display:flex;flex-wrap:wrap;gap:6px}
+.tm{border-radius:4px;padding:10px 0;width:74px;font-family:var(--d);font-weight:700;color:var(--ink);font-size:16px;background:var(--hi);text-align:center;font-variant-numeric:tabular-nums}
+.tm:hover{background:var(--ink);color:#fff}
+.tm.on{background:var(--ink);color:#fff;box-shadow:0 0 0 3px var(--hi)}
+.tm[disabled]{color:#B9C4D3;background:repeating-linear-gradient(135deg,#EEF2F7 0 5px,#F7F9FB 5px 10px);cursor:default;font-weight:500}
+.okb{padding:6px 0}
+.okb .tick{display:none}
+.okb h2{font-size:clamp(38px,5vw,60px);font-weight:800;margin-bottom:8px}
+.okb>p{color:var(--mu);font-size:17px}
+.tk{margin:24px 0 0;max-width:520px;border:2px solid var(--ink);border-radius:8px;background:#fff;position:relative}
+.tk:before{content:"";position:absolute;left:-2px;right:-2px;top:62px;border-top:2px dashed var(--ink)}
+.tk div{display:flex;justify-content:space-between;gap:14px;padding:11px 20px;font-size:16px;border-bottom:1px solid var(--rule)}
+.tk div:first-child{background:var(--hi);border-radius:6px 6px 0 0;padding:16px 20px;align-items:center;border-bottom:0;height:62px}
+.tk div:last-child{border:0}
+.tk span{color:var(--mu)}.tk div:first-child span{color:var(--ink);font-weight:500}.tk b{color:var(--ink);font-weight:600;text-align:right}
+.tk .code{font-family:var(--d);font-size:28px;font-weight:800;letter-spacing:-.02em}
+.okb .note svg{display:none}
+/* my visits */
+.dr{position:fixed;top:0;right:0;height:100%;width:min(460px,100%);background:#fff;z-index:70;transform:translateX(104%);transition:transform .28s cubic-bezier(.2,.8,.2,1);display:flex;flex-direction:column;border-left:2px solid var(--ink)}
+.dr.on{transform:none}
+.drh{display:flex;justify-content:space-between;align-items:center;padding:26px 26px 14px;border-bottom:3px solid var(--ink)}.drh h3{font-size:32px;font-weight:800}
+.drb{flex:1;overflow:auto;padding:0 26px 26px}
+.vc{border-bottom:1px solid var(--rule);padding:22px 0}
+.vc.past{opacity:.5}
+.vc h4{font-size:24px;margin-bottom:2px}.vc small{color:var(--mu);font-size:15px}
+.vc .when{font-family:var(--d);font-weight:700;color:var(--ink);font-size:19px;margin:10px 0 4px;letter-spacing:-.02em}
+.vc .cd{display:inline-block;background:var(--hi);padding:4px 10px;font-size:14.5px;color:var(--ink);font-weight:600;margin:6px 0;border-radius:3px}
+.vc .cd svg{display:none}
+.vc .ac{display:flex;gap:18px;margin-top:12px;flex-wrap:wrap}
+.vc .ac button{font-weight:600;font-size:15px;color:var(--ink);border-bottom:2px solid var(--ink);padding:0 0 1px;background:none;border-radius:0;border-top:0;border-left:0;border-right:0}
+.vc .ac button:hover{background:var(--hi)}
+.vc .trk{border-left:4px solid var(--cy);padding:4px 0 4px 14px;margin-top:12px;font-size:16px}
+.vc .trk b{font-family:var(--d);color:var(--ink)}
+.empty{color:var(--mu);padding:50px 0}.empty h4{font-size:26px;margin-bottom:6px}
+.toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,30px);background:var(--ink2);color:#fff;padding:13px 20px;border-radius:6px;opacity:0;transition:.25s;z-index:90;font-size:16px;pointer-events:none;white-space:nowrap}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+.mbar{display:none}
+#pre{position:fixed;inset:0;z-index:100;background:var(--ink);display:grid;place-items:center;transition:transform .7s cubic-bezier(.76,0,.24,1)}
+#pre.out{transform:translateY(-100%)}
+#pre div{font-family:var(--d);font-weight:800;color:#fff;font-size:clamp(40px,8vw,110px);letter-spacing:-.05em;line-height:.9;text-align:left}
+#pre div span{color:var(--hi)}
+#pre img,#pre i{display:none}
+#top{display:none}
+.rv{opacity:1}
+@media(max-width:1080px){nav.top{display:none}.hr{margin-left:auto}.ht,.about,.ct{grid-template-columns:1fr;gap:30px}.dgrid{grid-template-columns:1fr}.doc+.doc{border-left:0;border-top:1px solid var(--rule);padding-left:0}.pr,.plh{grid-template-columns:1fr 90px 110px}.pr p,.plh span:nth-child(2),.pr .go{display:none}.fg{grid-template-columns:1fr 1fr}.ph4{grid-template-columns:1fr 1fr}}
+@media(max-width:720px){body{font-size:16px}.wrap{padding:0 18px}.sec{padding:60px 0}.tel{display:none}.hr #hb{display:none}.hd{height:62px;gap:14px}.logo img{height:36px}.hero{padding-top:34px}.ht{margin-bottom:34px}.band{margin-top:50px;padding:54px 0 50px}.hrs{height:110px}.doc{grid-template-columns:110px 1fr;gap:18px;padding:26px 0!important}.doc img{width:110px;height:142px}.f2,.opt{grid-template-columns:1fr}.wz{padding:0}.wzb{grid-template-columns:1fr;border-radius:0;border:0;height:100%;box-shadow:none}.wzm{max-height:100vh;height:100%}.wzs{display:none}.wzh{padding:18px 18px 6px}.wzh h2{font-size:27px}.wzc{padding:10px 18px 16px}.wzf{padding:12px 18px 16px}.tm{width:calc(25% - 5px)}.fg{grid-template-columns:1fr}.mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:35;background:#fff;border-top:2px solid var(--ink);padding:10px 14px;gap:10px}.mbar .btn{flex:1}.mbar a.c{display:grid;place-items:center;width:54px;border:2px solid var(--ink);border-radius:6px;color:var(--ink)}.mbar a.c svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.8}footer{padding-bottom:96px}.urg{padding:44px 0}.bg{--dc:150px;min-width:760px}.bdr img{width:48px;height:60px}.bdr b{font-size:16px}.bdr{gap:10px}.pr h3{font-size:20px}.pr .n2{font-size:20px}.pr,.plh{grid-template-columns:1fr 70px 86px;gap:12px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+.scale span:last-child{transform:translateX(-100%)}
+.bl{display:none}
+@media(max-width:720px){
+ .bsc{overflow:visible}.bg{min-width:0}.scale,.nowl,.bt,.leg span:nth-child(n+2){display:none}
+ .br{display:block;min-height:0;padding:16px 0 18px}
+ .bdr{padding:0 0 12px}
+ .bl{display:flex;flex-wrap:wrap;gap:6px}
+ .bl .tm{width:calc(25% - 5px)}
+ .bl .none{color:var(--mu);font-size:15px}
+ .mbar .btn,.mbar a.c{height:52px;padding-top:0;padding-bottom:0}
+ .tabs button{padding:11px 14px 10px}
+}
+
+/* v3: a clinic site first */
+.hero{padding:70px 0 84px}
+.hg{display:grid;grid-template-columns:1.15fr 1fr;gap:70px;align-items:center}
+.hero h1{font-size:clamp(44px,6.4vw,100px)}
+.hp{font-size:21px;color:var(--tx);max-width:520px;margin:28px 0 30px;line-height:1.45}
+.hmeta{margin-top:26px;color:var(--mu);font-size:16px}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:start}
+.pt{display:block}
+.pt img{width:100%;aspect-ratio:4/5.1;object-fit:cover;object-position:50% 6%;border-radius:999px 999px 10px 10px;background:var(--tint)}
+.pt.p1{margin-top:64px}
+.pt b{display:block;font-family:var(--d);font-weight:800;font-size:clamp(20px,1.9vw,27px);color:var(--ink);letter-spacing:-.035em;margin-top:14px;line-height:1.05}
+.pt small{color:var(--mu);font-size:15px;display:block;margin-top:5px}
+.pt:hover b{text-decoration:underline;text-decoration-color:var(--hi);text-decoration-thickness:4px;text-underline-offset:5px}
+.band{margin-top:0;padding:96px 0 90px}
+.say{font-size:clamp(36px,5.6vw,88px)}
+.say2{font-size:21px;max-width:640px;margin-top:28px}
+.rl{display:inline-block;margin-top:26px;color:#fff;font-weight:600;border-bottom:3px solid var(--hi);padding-bottom:2px}
+.rl:hover{color:var(--hi)}
+.team{border-top:3px solid var(--ink)}
+.tmr{display:grid;grid-template-columns:260px 1fr;gap:56px;padding:48px 0;border-bottom:1px solid var(--rule);align-items:center}
+.tmr:nth-child(even){grid-template-columns:1fr 260px}.tmr:nth-child(even) img{order:2}
+.tmr img{width:260px;height:330px;object-fit:cover;object-position:50% 6%;border-radius:999px 999px 10px 10px}
+.tmr h3{font-size:clamp(40px,5.2vw,80px);font-weight:800;margin-bottom:8px}
+.tmr .role{font-size:20px;color:var(--mu);margin-bottom:22px}
+.tmr dl{max-width:520px;margin-bottom:24px}
+.tmr dl div{display:flex;justify-content:space-between;gap:14px;padding:10px 0;border-bottom:1px solid var(--rule);font-size:17px}
+.tmr dt{color:var(--mu)}.tmr dd{font-family:var(--d);font-weight:700;color:var(--ink);font-variant-numeric:tabular-nums}
+.pr{grid-template-columns:1fr 1.5fr 150px}
+.pr:hover{background:var(--hi2)}
+.tint .pr{border-color:#D5DEE9}
+.urg .tl{border-color:var(--ink)}
+.urg .acts{gap:26px}
+.c.f:hover{background:var(--ink)}
+@media(max-width:1080px){.hg{grid-template-columns:1fr;gap:44px}.duo{max-width:520px}.pr{grid-template-columns:1fr 130px}.pr .go{display:block}.pr p{display:none}}
+@media(max-width:720px){.hero{padding:36px 0 54px}.hp{font-size:18px;margin:20px 0 24px}.pt.p1{margin-top:34px}.band{padding:60px 0}.tmr,.tmr:nth-child(even){grid-template-columns:120px 1fr;gap:18px;padding:28px 0;align-items:start}.tmr:nth-child(even) img{order:0}.tmr img{width:120px;height:152px}.tmr .role{font-size:16px;margin-bottom:12px}.tmr dl div{font-size:15px}.pr{grid-template-columns:1fr 110px;gap:12px}}
+
+/* header v2 */
+header{border-bottom:1px solid var(--rule);transition:box-shadow .25s}
+header.s{box-shadow:0 10px 30px -24px rgba(8,40,90,.55)}
+.ut{background:var(--ink);color:#C5D4EA;font-size:14.5px;height:40px;overflow:hidden;transition:height .28s cubic-bezier(.2,.7,.2,1)}
+header.s .ut{height:0}
+.ut .wrap{display:flex;align-items:center;gap:30px;height:40px}
+.us{display:flex;align-items:center;gap:9px;color:#fff;font-weight:500}
+.od{width:9px;height:9px;border-radius:50%;background:#8FA3C2;flex:none}
+.od.on{background:var(--hi);box-shadow:0 0 0 4px rgba(33,205,192,.25)}
+.ur{margin-left:auto;display:flex;align-items:center;gap:26px}
+.lgs{display:flex;gap:10px;font-family:var(--d);font-weight:700;font-size:14.5px;letter-spacing:.01em}
+.lgs b{color:#fff;border-bottom:2px solid var(--hi)}.lgs span{color:#8FA3C2}.lgs:hover span{color:#fff}
+.ut .mv{color:#fff;border:0;padding:0;font-size:14.5px;font-weight:500}.ut .mv:hover{color:var(--hi)}
+.ut .mv b{background:var(--hi);color:var(--ink)}
+.hd{height:88px;gap:20px;transition:height .28s cubic-bezier(.2,.7,.2,1)}
+header.s .hd{height:68px}
+.logo img{height:54px;transition:height .28s cubic-bezier(.2,.7,.2,1)}
+header.s .logo img{height:42px}
+nav.top{margin:0 auto;gap:6px}
+nav.top a{font-size:16.5px;font-weight:500;padding:10px 16px;border-bottom:0;border-radius:6px;position:relative;transition:background .15s}
+nav.top a:hover{background:var(--tint);border-color:transparent}
+nav.top a:after{content:"";position:absolute;left:16px;right:16px;bottom:3px;height:3px;background:var(--hi);transform:scaleX(0);transform-origin:left;transition:transform .25s cubic-bezier(.2,.7,.2,1)}
+nav.top a.on{font-weight:600}nav.top a.on:after{transform:scaleX(1)}
+.hr{gap:22px}
+.tel{display:flex;flex-direction:column;align-items:flex-end;line-height:1.1;font-size:20px}
+.tel small{font-family:var(--b);font-weight:500;font-size:13px;color:var(--mu);letter-spacing:0;margin-bottom:3px}
+.tel:hover span{text-decoration:underline;text-decoration-color:var(--hi);text-decoration-thickness:3px;text-underline-offset:4px}
+.hr .btn{padding:14px 22px}
+.mn{display:none;width:48px;height:48px;border:2px solid var(--ink);border-radius:6px;flex-direction:column;align-items:center;justify-content:center;gap:7px}
+.mn i{display:block;width:20px;height:2px;background:var(--ink);transition:transform .25s}
+header.mo .mn i:first-child{transform:translateY(4.5px) rotate(45deg)}header.mo .mn i:last-child{transform:translateY(-4.5px) rotate(-45deg)}
+.mnu{position:fixed;inset:0;z-index:38;background:#fff;padding:200px 24px 110px;display:flex;flex-direction:column;justify-content:space-between;transform:translateY(-102%);transition:transform .4s cubic-bezier(.76,0,.24,1);overflow:auto}
+.mnu.on{transform:none}
+.mnu nav{display:flex;flex-direction:column;border-top:3px solid var(--ink)}
+.mnu nav a,.mnu nav button{font-family:var(--d);font-weight:800;font-size:38px;letter-spacing:-.04em;color:var(--ink);padding:14px 0;border-bottom:1px solid var(--rule);text-align:left;line-height:1}
+.mnu nav a.on{color:var(--ink)}.mnu nav a:active,.mnu nav button:active{background:var(--hi2)}
+.mf p{color:var(--mu);margin-top:14px;font-size:15.5px}
+@media(max-width:1180px){nav.top a{padding:10px 10px;font-size:15.5px}nav.top a:after{left:10px;right:10px}.tel small{display:none}}
+@media(max-width:1080px){.mn{display:flex}.hr{margin-left:auto}.ua{display:none}}
+@media(max-width:720px){.hd{height:68px}header.s .hd{height:60px}.logo img{height:42px}header.s .logo img{height:38px}.ut{font-size:13.5px}.ut .wrap{gap:14px}.ur{gap:16px}.ut .mv{display:none}.mnu{padding-top:214px}}
+
+/* v4 sections */
+.btn.w{background:#fff;color:var(--ink);border-color:#fff}.btn.w:hover{background:var(--hi);border-color:var(--hi);color:var(--ink)}
+.mo .xr{opacity:0;transform:translateY(34px) scale(.97);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+.mo .xr.in{opacity:1;transform:none}
+/* hero */
+.xh{padding:56px 0 90px;overflow:hidden}
+.xhg{display:grid;grid-template-columns:1.08fr 1fr;gap:60px;align-items:center}
+.xh h1{font-size:clamp(44px,6.2vw,98px);font-weight:800;letter-spacing:-.05em;line-height:.92;text-wrap:balance}
+.xst{position:relative;aspect-ratio:1/1.02;width:100%;max-width:620px;justify-self:end}
+.xa1{position:absolute;left:19%;right:0;top:0;bottom:0;background:var(--ink);border-radius:999px 999px 28px 28px}
+.xa2{position:absolute;left:0;top:13%;width:36%;aspect-ratio:1;border-radius:50%;background:var(--hi);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:var(--ink);z-index:3;padding:0 8%}
+.xa2 b{font-family:var(--d);font-weight:800;font-size:clamp(44px,6.2vw,92px);letter-spacing:-.06em;line-height:.85}
+.xa2 span{font-size:clamp(11px,1.05vw,15px);font-weight:600;line-height:1.2;margin-top:6px}
+.xa3{position:absolute;left:5%;bottom:3%;width:23%;aspect-ratio:1;border-radius:50%;border:3px solid var(--cy)}
+.xp{position:absolute;display:block;z-index:2;text-align:center}
+.xp img{display:block;width:100%;aspect-ratio:4/5.3;object-fit:cover;object-position:50% 8%;border-radius:999px 999px 14px 14px;border:6px solid #fff;background:var(--tint);transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+.xp b{display:block;color:#fff;font-family:var(--d);font-weight:700;font-size:clamp(13px,1.25vw,18px);letter-spacing:-.02em;margin-top:10px;line-height:1.1}
+.xp:hover img{transform:translateY(-8px)}
+.xp0{left:27%;width:34%;bottom:6%}
+.xp1{left:64%;width:30%;bottom:19%}
+body:not(.ready) .xst>*{opacity:0}
+.mo .ready .xst>*{animation:xpop .9s cubic-bezier(.2,.8,.2,1) both}
+.mo .ready .xst .xa2{animation-delay:.35s}.mo .ready .xst .xa3{animation-delay:.5s}.mo .ready .xst .xp0{animation-delay:.15s}.mo .ready .xst .xp1{animation-delay:.25s}
+@keyframes xpop{from{opacity:0;transform:translateY(40px) scale(.9)}to{opacity:1;transform:none}}
+/* moving band */
+.xmq{background:var(--hi);overflow:hidden;padding:22px 0;border-top:3px solid var(--ink);border-bottom:3px solid var(--ink)}
+.xmt{display:flex;align-items:center;width:max-content;animation:xmq 60s linear infinite}
+.xmt span{font-family:var(--d);font-weight:800;font-size:clamp(30px,4.2vw,60px);letter-spacing:-.045em;color:var(--ink);white-space:nowrap;line-height:1}
+.xmt img{height:clamp(26px,3.4vw,46px);margin:0 clamp(22px,3vw,44px)}
+@keyframes xmq{to{transform:translateX(-50%)}}
+/* promise band */
+.xpb{background:var(--ink);color:#fff;padding:110px 0;position:relative;overflow:hidden}
+.xpb:before{content:"";position:absolute;right:-180px;top:-180px;width:520px;height:520px;border-radius:50%;border:3px solid rgba(30,180,236,.35)}
+.xpg{display:grid;grid-template-columns:1.25fr 1fr;gap:70px;align-items:center;position:relative}
+.xpb .say{font-size:clamp(36px,4.9vw,76px)}
+.xbb{display:flex;flex-direction:column;align-items:flex-start;gap:18px}
+.xbb small{font-size:15px;color:#9FB4D4;margin-bottom:4px}
+.xbb span,.xbb a{font-family:var(--d);font-weight:800;letter-spacing:-.04em;line-height:1;padding:26px 34px;font-size:clamp(26px,3vw,44px)}
+.xbb .b1{background:var(--hi);color:var(--ink);border-radius:36px 36px 36px 8px;rotate:-3deg}
+.xbb .b2{background:#fff;color:var(--ink);border-radius:36px 36px 8px 36px;align-self:flex-end;rotate:2deg}
+.xbb .b3{border:3px solid var(--cy);color:#fff;border-radius:36px 36px 36px 8px;font-size:clamp(18px,1.6vw,24px);font-weight:700;padding:20px 28px;letter-spacing:-.02em;rotate:-1deg;transition:background .15s,color .15s}
+.xbb .b3:hover{background:var(--cy);color:var(--ink2)}
+/* doctors */
+.xdg{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.xd{position:relative;overflow:hidden;border-radius:28px;padding:44px 44px 48px;min-height:560px}
+.xd0{background:var(--ink);color:#fff}.xd1{background:var(--hi);color:var(--ink)}
+.xdt{position:relative;z-index:2;max-width:57%}
+.xd .role{font-size:17px;font-weight:500;opacity:.8;margin-bottom:12px}
+.xd h3{font-size:clamp(40px,4.6vw,70px);font-weight:800;letter-spacing:-.05em;line-height:.92;margin-bottom:30px}
+.xd0 h3{color:#fff}
+.xd dl{margin-bottom:28px}
+.xd dl div{display:flex;justify-content:space-between;gap:14px;padding:11px 0;border-bottom:1px solid rgba(255,255,255,.22);font-size:16.5px}
+.xd1 dl div{border-color:rgba(11,58,122,.25)}
+.xd dt{opacity:.8}.xd dd{font-family:var(--d);font-weight:700;font-variant-numeric:tabular-nums;text-align:right}
+.xd>img{position:absolute;right:34px;bottom:0;width:36%;max-width:250px;aspect-ratio:4/5.4;object-fit:cover;object-position:50% 8%;border-radius:999px 999px 0 0;z-index:1;border:6px solid #fff;border-bottom:0}
+.xdc{position:absolute;right:-90px;bottom:-130px;width:430px;aspect-ratio:1;border-radius:50%;background:rgba(255,255,255,.09)}
+.xd1 .xdc{background:rgba(255,255,255,.35)}
+/* services */
+.xsg{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.xsl{border-top:3px solid var(--ink)}
+.xsr{display:block;width:100%;text-align:left;padding:19px 0 19px 0;border-bottom:1px solid var(--rule);position:relative;transition:padding .28s cubic-bezier(.2,.7,.2,1)}
+.xsr:before{content:"";position:absolute;left:0;top:14px;bottom:14px;width:7px;background:var(--hi);border-radius:4px;transform:scaleY(0);transition:transform .28s cubic-bezier(.2,.7,.2,1)}
+.xsr span{font-family:var(--d);font-weight:700;font-size:clamp(24px,2.5vw,36px);letter-spacing:-.04em;color:#7F93B3;line-height:1.05;transition:color .2s}
+.xsr em{display:none;font-style:normal;color:var(--mu);font-size:15.5px;margin-top:6px}
+.xsr.on{padding-left:26px}.xsr.on:before{transform:none}.xsr.on span{color:var(--ink)}
+.xsp{position:sticky;top:104px;background:var(--ink);color:#fff;border-radius:28px;padding:40px;min-height:540px;display:flex;flex-direction:column;justify-content:space-between;gap:30px;overflow:hidden}
+.xsi{width:210px;height:210px;border-radius:50%;background:rgba(255,255,255,.08);display:grid;place-items:center;margin-bottom:30px}
+.xsi svg{width:150px;height:150px;fill:none;stroke-width:6;stroke-linecap:round;stroke-linejoin:round;overflow:visible}
+.xsi .w{stroke:#fff}.xsi .t{stroke:var(--hi)}.xsi .tf{fill:var(--hi);stroke:none}
+.xsp h3{color:#fff;font-size:clamp(30px,3.2vw,46px);font-weight:800;letter-spacing:-.045em;margin-bottom:14px}
+.xsp p{color:#C5D4EA;font-size:18px;max-width:460px}
+.xsf{display:flex;justify-content:space-between;align-items:center;gap:20px;border-top:1px solid rgba(255,255,255,.22);padding-top:22px}
+.xsf span{font-family:var(--d);font-weight:700;font-size:20px}
+.xsp.sw .xsw{animation:xsw .45s cubic-bezier(.2,.7,.2,1) both}
+@keyframes xsw{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+/* first visit */
+.xv{background:var(--hi2);padding:100px 0 104px}
+.xv .sh2{margin-bottom:54px}
+.xvg{display:grid;grid-template-columns:repeat(3,1fr);gap:44px}
+.xvg>div{border-top:3px solid var(--ink);padding-top:8px}
+.xvg b{display:block;font-family:var(--d);font-weight:800;font-size:clamp(110px,13vw,190px);line-height:.95;letter-spacing:-.06em;color:transparent;-webkit-text-stroke:3px var(--ink)}
+.xvg>div:first-child b{color:var(--ink)}
+.xvg h3{font-size:clamp(24px,2.3vw,32px);font-weight:800;margin:6px 0 10px}
+.xvg p{font-size:17.5px;color:var(--tx);max-width:340px}
+/* about */
+.xag{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.xat h2{font-size:clamp(32px,3.9vw,58px);font-weight:800;text-wrap:balance;margin-bottom:24px}
+.xat p{font-size:18.5px;margin-bottom:16px;max-width:540px}
+.xtg{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.xtg span{font-family:var(--d);font-weight:700;font-size:18px;letter-spacing:-.02em;padding:13px 22px;border-radius:999px;border:2px solid var(--ink);color:var(--ink)}
+.xtg .g0{background:var(--ink);color:#fff}.xtg .g1{background:var(--hi);border-color:var(--hi)}.xtg .g3{background:var(--hi2);border-color:var(--hi2)}
+.xco{position:relative;aspect-ratio:1/1.02;width:100%;max-width:620px;justify-self:end}
+.xco img{position:absolute;object-fit:cover}
+.xco .c1{left:0;top:0;width:56%;aspect-ratio:4/5.2;border-radius:999px 999px 20px 20px}
+.xco .c2{right:0;top:7%;width:39%;aspect-ratio:1;border-radius:50%}
+.xco .c3{right:5%;bottom:0;width:47%;aspect-ratio:1;border-radius:24px;border:8px solid #fff}
+.xco .c4{position:absolute;left:7%;bottom:3%;width:36%;aspect-ratio:1;border-radius:28px 28px 28px 8px;background:var(--hi);color:var(--ink);display:flex;flex-direction:column;justify-content:center;padding:0 9%;rotate:-4deg}
+.xco .c4 b{font-family:var(--d);font-weight:800;font-size:clamp(34px,4vw,60px);letter-spacing:-.05em;line-height:.9}
+.xco .c4 span{font-size:clamp(12px,1.05vw,15px);font-weight:600;line-height:1.25;margin-top:8px}
+/* urgent */
+.urg{position:relative;overflow:hidden;padding:84px 0}
+.urg .wrap{position:relative;z-index:1}
+.xu1,.xu2{position:absolute;border-radius:50%;pointer-events:none}
+.xu1{width:380px;height:380px;right:-110px;top:-150px;background:rgba(255,255,255,.3)}
+.xu2{width:190px;height:190px;left:38%;bottom:-120px;border:3px solid var(--ink);opacity:.35}
+/* contact */
+.xcr{display:flex;flex-direction:column;gap:40px}
+.xmap{position:relative;height:300px;border-radius:28px;overflow:hidden;background:var(--tint);border:2px solid var(--ink)}
+.xmap iframe{width:100%;height:100%;border:0;display:block;pointer-events:none}
+.xmap .btn{position:absolute;left:16px;bottom:16px}
+@media(max-width:1080px){.xhg,.xpg,.xag{grid-template-columns:1fr;gap:44px}.xst,.xco{justify-self:start;max-width:560px}.xdg{grid-template-columns:1fr}.xd{min-height:0}.xsg{gap:30px}.xbb{max-width:520px}}
+@media(max-width:900px){.xsg{grid-template-columns:1fr}.xsp{display:none}.xsr,.xsr.on{padding:16px 0}.xsr:before{display:none}.xsr span{color:var(--ink)}.xsr em{display:block}.xvg{grid-template-columns:1fr;gap:26px}.xvg b{font-size:96px}}
+@media(max-width:720px){.xh{padding:34px 0 56px}.xpb{padding:64px 0}.xbb span,.xbb a{padding:20px 24px}.xd{padding:30px 24px 0;border-radius:22px}.xdt{max-width:none}.xd h3{margin-bottom:20px}.xd>img{position:relative;right:auto;display:block;margin:30px auto 0;width:200px}.xdc{right:-140px;bottom:-200px}.xv{padding:60px 0}.xv .sh2{margin-bottom:30px}.urg{padding:56px 0}.xmap{height:240px;border-radius:22px}.xa3{display:none}}
+
+/* ===== Tavo šypsena theme ===== */
+:root{--ink:#0E2C47;--ink2:#081D31;--cy:#0F6FB6;--bl:#0F6FB6;--hi:#18AFD3;--hi2:#DFF3F9;--tx:#22364B;--mu:#62748A;--rule:#DCE4EC;--tint:#F6F3EE;--d:"Sora","Segoe UI",system-ui,sans-serif;--b:"Figtree","Segoe UI",system-ui,sans-serif}
+h1,h2,h3,h4{font-weight:600;letter-spacing:-.03em}
+.btn{background:var(--bl);border-color:var(--bl);border-radius:999px;padding:15px 26px}
+.btn:hover{background:var(--ink);border-color:var(--ink)}
+.btn.ghost{background:#fff;color:var(--bl);border-color:var(--bl)}.btn.ghost:hover{background:var(--hi2);border-color:var(--bl)}
+.btn.w{background:#fff;color:var(--ink);border-color:#fff}.btn.w:hover{background:var(--hi);border-color:var(--hi);color:#fff}
+.btn.sm{padding:10px 18px}
+.logo img{height:72px}header.s .logo img{height:52px}.hd{height:96px}
+.bdr img{width:64px;height:64px;border-radius:50%}.op img{width:52px;height:52px;border-radius:50%}
+#pre{background:#fff}#pre img{display:block;width:min(280px,58vw);animation:zpl 1.2s ease-in-out infinite alternate}
+@keyframes zpl{from{opacity:.5;transform:scale(.96)}to{opacity:1;transform:none}}
+.hw div span small{color:var(--mu);font-size:14px;margin-left:8px}.hw div.td span small{color:var(--ink)}
+.fbig{font-weight:600}.zfa{color:#B9CADC;font-size:15.5px;max-width:360px;margin-top:18px}
+.mnu nav a,.mnu nav button{font-weight:600}
+#lb{position:fixed;inset:0;z-index:120;background:rgba(8,29,49,.93);display:none;place-items:center;padding:4vw;cursor:zoom-out}
+#lb.on{display:grid}#lb img{max-width:100%;max-height:88vh;border-radius:18px}
+.zsec{padding:104px 0}
+.zsec h2,.zcta h2{font-size:clamp(30px,3.7vw,54px);line-height:1.06;letter-spacing:-.035em;font-weight:600;color:var(--ink);text-wrap:balance}
+.zlead{font-size:19px;color:var(--mu);max-width:640px;margin-top:16px}
+.zhead{margin-bottom:48px}
+#times h2{font-size:clamp(30px,3.7vw,54px);line-height:1.06;letter-spacing:-.035em;font-weight:600}#times .lead2{font-size:19px;margin-top:16px;max-width:640px}#times{padding:104px 0}
+/* hero */
+.zh{position:relative;min-height:min(760px,88vh);display:flex;align-items:center;color:#fff;overflow:hidden;background:var(--ink)}
+.zhi{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 45%}
+.mo .zhi{animation:zkb 16s ease-out both}
+@keyframes zkb{from{transform:scale(1.14)}to{transform:none}}
+.zh:before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(95deg,rgba(8,34,60,.95) 0%,rgba(12,84,148,.84) 44%,rgba(15,111,182,.3) 100%)}
+.zhw{position:relative;z-index:2;padding-top:80px;padding-bottom:170px;width:100%}
+.zht{max-width:760px}
+.zh h1{color:#fff;font-size:clamp(38px,5.4vw,82px);line-height:1.03;letter-spacing:-.04em;font-weight:600;text-wrap:balance}
+.zh p{font-size:clamp(18px,1.5vw,21px);color:#D6E6F5;max-width:580px;margin:24px 0 34px}
+.ztel{font-family:var(--d);font-weight:600;font-size:22px;color:#fff;border-bottom:2px solid var(--hi);padding-bottom:2px;white-space:nowrap}
+.zcv{position:absolute;left:0;right:0;bottom:-1px;width:100%;height:clamp(46px,8vw,120px);z-index:2;display:block}
+/* offers */
+.zof{position:relative;z-index:3;padding:6px 0 36px}
+.zog{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.zo{display:flex;flex-direction:column;align-items:flex-start;text-align:left;padding:30px 30px 28px;border-radius:26px;border:1.5px solid var(--rule);background:#fff;transition:transform .3s cubic-bezier(.2,.7,.2,1),border-color .3s,box-shadow .3s}
+.zo:hover{transform:translateY(-6px);border-color:var(--bl);box-shadow:0 26px 40px -30px rgba(14,44,71,.55)}
+.zo small{font-size:15px;color:var(--mu);font-weight:500}
+.zo b{font-family:var(--d);font-weight:600;font-size:clamp(44px,5vw,72px);letter-spacing:-.05em;color:var(--bl);line-height:1;margin:8px 0 16px}
+.zo h3{font-size:22px;margin-bottom:6px}
+.zo p{font-size:16px;color:var(--mu)}
+.zo.e{background:var(--ink);border-color:var(--ink)}.zo.e h3{color:#fff}.zo.e b{color:var(--hi)}.zo.e p,.zo.e small{color:#B9CADC}
+/* emergency */
+.zem{background:var(--tint)}
+.zeg{display:grid;grid-template-columns:1.1fr .9fr;gap:70px;align-items:center}
+.zem p{font-size:19px;max-width:560px;margin-top:20px}
+.zcall{display:inline-flex;align-items:center;gap:18px;margin-top:34px;background:var(--bl);color:#fff;border-radius:999px;padding:12px 36px 12px 12px;transition:background .2s}
+.zcall:hover{background:var(--ink)}
+.zcall i{width:58px;height:58px;border-radius:50%;background:#fff;display:grid;place-items:center;position:relative;flex:none}
+.zcall i svg{width:26px;height:26px;stroke:var(--bl);fill:none;stroke-width:2;stroke-linejoin:round}
+.zcall i:after{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid var(--bl);animation:zring 1.8s ease-out infinite}
+@keyframes zring{from{transform:scale(1);opacity:.9}to{transform:scale(1.75);opacity:0}}
+.zcall span{font-family:var(--d);font-weight:600;font-size:clamp(22px,2.2vw,30px);letter-spacing:-.02em;line-height:1.1;white-space:nowrap}
+.zcall small{display:block;font-family:var(--b);font-weight:500;font-size:14px;opacity:.85;letter-spacing:0;margin-bottom:3px}
+.zef{background:var(--ink);border-radius:30px;padding:14px 36px 6px;color:#fff}
+.zef div{display:flex;align-items:center;gap:22px;padding:24px 0;border-bottom:1px solid rgba(255,255,255,.16)}
+.zef b{font-family:var(--d);font-weight:600;font-size:clamp(32px,3.4vw,50px);color:var(--hi);letter-spacing:-.04em;min-width:3.5em;line-height:1;white-space:nowrap}
+.zef span{font-size:17.5px;color:#D6E2EE}
+.zem .zef p{font-size:14px;color:#9DB2C8;margin:0;padding:16px 0 14px}
+/* team */
+.ztg{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.ztc{border:1.5px solid var(--rule);border-radius:28px;padding:34px 32px 32px;display:flex;flex-direction:column;background:#fff}
+.zav{width:108px;height:108px;border-radius:50%;background:linear-gradient(140deg,#1B8FD6,#0B5A9C);display:grid;place-items:center;color:#fff;font-family:var(--d);font-weight:600;font-size:36px;letter-spacing:-.02em;box-shadow:0 0 0 6px #fff,0 0 0 8px var(--hi);margin:8px 0 28px 8px}
+.ztc h3{font-size:27px}
+.ztc .role{color:var(--bl);font-weight:600;margin:6px 0 16px}
+.ztc p,.ztc blockquote{font-size:16.5px;color:var(--tx)}
+.ztc blockquote{border-left:3px solid var(--hi);padding-left:16px}
+.ztc blockquote cite{display:block;font-style:normal;color:var(--mu);font-size:14.5px;margin-top:8px}
+.zch{display:flex;flex-wrap:wrap;gap:7px;margin:20px 0 24px}
+.zch span{font-size:14.5px;font-weight:500;background:var(--hi2);color:var(--ink);padding:7px 13px;border-radius:999px}
+.ztc dl{margin-top:auto;border-top:1px solid var(--rule)}
+.ztc dl div{display:flex;justify-content:space-between;gap:12px;padding:11px 0;border-bottom:1px solid var(--rule);font-size:15.5px}
+.ztc dt{color:var(--mu)}.ztc dd{font-weight:600;color:var(--ink);font-variant-numeric:tabular-nums}
+.ztc .btn{margin-top:22px;align-self:flex-start}
+/* price list */
+.zs{background:var(--hi2)}
+.zsg{display:grid;grid-template-columns:1.15fr 1fr;gap:70px;align-items:start}
+.zpr{display:flex;align-items:baseline;gap:14px;width:100%;text-align:left;padding:24px 0;border-bottom:1.5px solid rgba(14,44,71,.16);transition:padding .25s cubic-bezier(.2,.7,.2,1)}
+.zpr:first-child{border-top:2px solid var(--ink)}
+.zpr .n{font-family:var(--d);font-weight:600;font-size:clamp(20px,2vw,27px);letter-spacing:-.03em;color:var(--ink)}
+.zpr .n small{display:block;font-family:var(--b);font-weight:400;font-size:15.5px;color:var(--mu);letter-spacing:0;margin-top:6px;max-width:400px;line-height:1.45}
+.zpr i{flex:1;border-bottom:2px dotted rgba(14,44,71,.38);min-width:30px;align-self:flex-start;margin-top:22px}
+.zpr .p{font-family:var(--d);font-weight:600;font-size:clamp(26px,2.8vw,40px);color:var(--bl);letter-spacing:-.04em;white-space:nowrap;align-self:flex-start}
+.zpr .p small{font-family:var(--b);font-size:15px;font-weight:500;color:var(--mu);letter-spacing:0;margin-right:7px}
+.zpr:hover{padding-left:12px}
+.zot{background:#fff;border-radius:28px;padding:30px 32px}
+.zot h3{font-size:22px;margin-bottom:10px}
+.zor{display:flex;justify-content:space-between;align-items:center;gap:14px;width:100%;text-align:left;padding:14px 0;border-bottom:1px solid var(--rule);font-size:17px;font-weight:600;color:var(--ink);transition:color .15s}
+.zor small{font-weight:400;color:var(--mu);font-size:14.5px;white-space:nowrap}
+.zor:hover{color:var(--bl)}
+.zot p{font-size:15px;color:var(--mu);margin-top:16px}
+.zpay{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}.zpay span{border:1.5px solid var(--rule);border-radius:999px;padding:7px 13px;font-size:14.5px;font-weight:500;color:var(--ink)}
+/* TLK */
+.zk{background:var(--tint)}
+.zkg{display:grid;grid-template-columns:.9fr 1.1fr;gap:70px;align-items:start}
+.zkb{font-family:var(--d);font-weight:600;font-size:clamp(44px,5.6vw,88px);letter-spacing:-.05em;color:var(--bl);line-height:1;margin-top:34px;white-space:nowrap}
+.zkb small{display:block;font-family:var(--b);font-size:16px;font-weight:500;color:var(--mu);letter-spacing:0;margin-bottom:10px}
+.zkp{background:#fff;border-radius:28px;padding:30px 32px 26px}
+.zkp h3{font-size:20px;margin-bottom:14px}
+.zkt{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px}
+.zkt button{border:1.5px solid var(--rule);border-radius:999px;padding:10px 16px;font-weight:600;font-size:15.5px;color:var(--ink);transition:background .15s,color .15s,border-color .15s}
+.zkt button:hover{border-color:var(--ink)}
+.zkt button.on{background:var(--ink);border-color:var(--ink);color:#fff}
+.zkr{display:flex;justify-content:space-between;align-items:center;gap:24px;padding:18px 0;border-bottom:1px solid var(--rule)}
+.zkr span{font-size:16.5px}
+.zkr b{font-family:var(--d);font-weight:600;font-size:clamp(21px,2.1vw,29px);color:var(--bl);white-space:nowrap;letter-spacing:-.03em}
+.zkn{font-size:14.5px;color:var(--mu);margin-top:16px}
+.zks{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:64px}
+.zks div{border-top:2px solid var(--ink);padding-top:20px}
+.zks div b{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--bl);color:#fff;font-family:var(--d);font-weight:600;font-size:19px;margin-bottom:16px}
+.zks h3{font-size:22px;margin-bottom:8px}.zks p{font-size:16px;color:var(--tx)}
+.zkc{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-top:48px;background:var(--ink);border-radius:999px;padding:14px 14px 14px 36px;color:#fff;font-family:var(--d);font-weight:600;font-size:20px;letter-spacing:-.02em}
+/* numbers */
+.zn{position:relative;color:#fff;padding:100px 0;overflow:hidden;background:var(--ink)}
+.zn>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.zn:before{content:"";position:absolute;inset:0;background:rgba(10,58,104,.88);z-index:1}
+.zng{position:relative;z-index:2;display:grid;grid-template-columns:repeat(4,1fr);gap:30px}
+.zng div{border-left:2px solid var(--hi);padding-left:22px}
+.zng b{display:block;font-family:var(--d);font-weight:600;font-size:clamp(44px,5.8vw,90px);letter-spacing:-.05em;line-height:1;font-variant-numeric:tabular-nums;white-space:nowrap}
+.zng span{display:block;margin-top:12px;font-size:17px;color:#CFE0F0}
+/* reviews */
+.zrg{columns:3;column-gap:22px}
+.zrv{break-inside:avoid;margin-bottom:22px;border-radius:28px 28px 28px 6px;padding:28px 28px 24px;background:var(--hi2);color:var(--ink)}
+.zrv:nth-child(3n+2){background:var(--ink);color:#fff;border-radius:28px 28px 6px 28px}
+.zrv:nth-child(3n){background:#fff;border:1.5px solid var(--rule)}
+.zrv p{font-size:18px;line-height:1.5}
+.zrv:first-child p{font-family:var(--d);font-size:23px;font-weight:500;letter-spacing:-.02em;line-height:1.32}
+.zw{margin-top:18px;font-weight:600;font-size:15.5px}
+.zw small{display:block;font-weight:400;opacity:.7;font-size:14.5px}
+/* gallery */
+.zg{background:var(--tint);padding-bottom:150px}
+.zgg{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:150px;gap:14px}
+.zgg button{border-radius:22px;overflow:hidden;position:relative;cursor:zoom-in;background:var(--rule)}
+.zgg img{width:100%;height:100%;object-fit:cover;transition:transform .7s cubic-bezier(.2,.7,.2,1)}
+.zgg button:hover img{transform:scale(1.06)}
+.zgg .g1{grid-column:span 5;grid-row:span 3}.zgg .g2{grid-column:span 3;grid-row:span 3}.zgg .g3{grid-column:span 4;grid-row:span 2}.zgg .g4{grid-column:span 4;grid-row:span 1}
+.zgg .g5,.zgg .g6,.zgg .g7{grid-column:span 4;grid-row:span 2}
+/* cta */
+.zcta{position:relative;background:var(--bl);color:#fff;padding:170px 0 100px;text-align:center}
+.zcta svg{position:absolute;top:-1px;left:0;width:100%;height:clamp(46px,8vw,120px);display:block}
+.zcta h2{color:#fff;font-size:clamp(32px,4.4vw,64px)}
+.zcta p{font-size:20px;color:#DCEBF8;margin:14px 0 32px}
+/* contact */
+.zcg{display:grid;grid-template-columns:1fr 1fr;gap:70px}
+.zad{font-family:var(--d);font-weight:600;font-size:clamp(30px,3.6vw,52px);letter-spacing:-.035em;line-height:1.06;color:var(--ink);margin-top:26px}
+.zad a{border-bottom:3px solid var(--hi)}
+.zcl{display:flex;flex-direction:column;gap:8px;margin-top:26px}
+.zcl a{font-family:var(--d);font-weight:600;font-size:clamp(20px,2vw,26px);color:var(--bl);align-self:flex-start;letter-spacing:-.02em}
+.zcl a:hover{color:var(--ink)}
+.zar{display:grid;grid-template-columns:1.4fr 1fr;gap:16px;margin-top:34px}
+.zar div{background:var(--tint);border-radius:22px;padding:22px}
+.zar h4{font-size:17px;margin-bottom:8px}.zar p{font-size:15px;color:var(--tx)}
+@media(max-width:1180px){nav.top a{padding:10px 9px;font-size:15px}}
+@media(max-width:1080px){.zeg,.zsg,.zkg,.zcg{grid-template-columns:1fr;gap:40px}.ztg{grid-template-columns:1fr;max-width:640px}.zrg{columns:2}.zng{grid-template-columns:1fr 1fr;gap:44px 24px}}
+@media(max-width:720px){.zsec{padding:64px 0}.zhead{margin-bottom:30px}.zh{min-height:0}.zhw{padding-top:50px;padding-bottom:96px}.zog{grid-template-columns:1fr;gap:12px}.zo{padding:22px 22px 20px;border-radius:22px}.zo b{margin:4px 0 10px}.zrg{columns:1}.zks{grid-template-columns:1fr;margin-top:40px}.zgg{grid-template-columns:repeat(2,1fr);grid-auto-rows:130px;gap:10px}.zgg button{grid-column:span 1!important;grid-row:span 1!important;border-radius:16px}.zgg .g1{grid-column:span 2!important;grid-row:span 2!important}.zar{grid-template-columns:1fr}.zef{padding:8px 24px 2px;border-radius:24px}.zef div{gap:14px;padding:18px 0}.zkc{border-radius:26px;padding:22px;font-size:18px}.zpr{flex-wrap:wrap;padding:18px 0}.zpr i{display:none}.zpr .n{flex:1 1 100%}.zcta{padding:110px 0 70px}.zkp,.zot{padding:22px 20px;border-radius:22px}.ztc{padding:26px 22px;border-radius:22px}.zg{padding-bottom:100px}.zn{padding:64px 0}.zcall{padding:10px 26px 10px 10px;gap:14px}.zcall i{width:50px;height:50px}.logo img{height:46px}header.s .logo img{height:40px}.zrv{padding:22px 22px 20px}.zrv:first-child p{font-size:20px}}
+
+</style>
+</head>
+<body>
+<div id="pre" aria-hidden="true"><img src="img/logo.png" alt=""></div>
+<div class="demo" id="demo"></div>
+<header id="hd">
+ <div class="ut"><div class="wrap"><span class="us"><i class="od" id="od"></i><span id="ost"></span></span><span class="ua" id="uadr"></span><span class="ur"><button class="lgs" data-act="lang" id="lgb" aria-label="Language"></button><button class="mv" data-act="visits"><span id="mvl"></span><b id="mvn"></b></button></span></div></div>
+ <div class="wrap hd">
+  <a class="logo" href="#top0"><img src="img/logo.png" alt="Tavo šypsena"></a>
+  <nav class="top" id="nav"></nav>
+  <div class="hr"><a class="tel" href="tel:+37062076494"><small id="telL"></small><span>+370 620 76494</span></a><button class="btn" data-act="book" id="hb"></button><button class="mn" data-act="menu" aria-label="Menu"><i></i><i></i></button></div>
+ </div>
+</header>
+<div class="mnu" id="mnu" data-lenis-prevent><nav id="mnav"></nav><div class="mf"><a class="tl" href="tel:+37062076494">+370 620 76494</a><p id="madr"></p></div></div>
+<div id="lb" data-act="lbx"><img alt=""></div>
+<main id="app"></main>
+<footer id="ft"></footer>
+<div class="mbar"><a class="c" href="tel:+37062076494" aria-label="Call"><svg class="ico" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></a><button class="btn" data-act="book" id="mb"></button></div>
+<div class="ov" id="ov" data-act="close"></div>
+<div class="wz" id="wz"><div class="wzb" role="dialog" aria-modal="true" data-lenis-prevent><aside class="wzs" id="wzs"></aside><div class="wzm"><div class="wzh"><h2 id="wzt"></h2><button class="x" data-act="close" aria-label="Close">&times;</button></div><div class="wzc" id="wzc"></div><div class="wzf" id="wzf"></div></div></div></div>
+<aside class="dr" id="dr" data-lenis-prevent><div class="drh"><h3 id="drt"></h3><button class="x" data-act="close" aria-label="Close">&times;</button></div><div class="drb" id="drb"></div></aside>
+<div class="toast" id="toast"></div>
+<button id="top" data-act="top" aria-label="Top">&uarr;</button>
+<script src="lenis.min.js"></script>
+<script>
+/* ---------- texts ---------- */
+const T={
+demo:['„Geri Dantys“ svetainės koncepcija, sukurta „Oaklines“. Laisvi laikai yra pavyzdiniai. Registracijos niekur nesiunčiamos.','Website concept for Geri Dantys by Oaklines. Free times are samples. Bookings are not sent anywhere.'],
+h1:['Odontologijos klinika arčiau namų.','A dental clinic close to home.'],telL:['Skambinkite','Call us'],yrs29:['metai patirties kartu','years of experience together'],m1:['Švelniai','Gently'],m2:['Aiškiai','Clearly'],m3:['Arčiau namų','Close to home'],m5:['Šilainiai, Kaunas','Šilainiai, Kaunas'],pbL:['Ką dažniausiai mini pacientai','What patients mention most'],pb1:['Švelnus gydymas','Gentle treatment'],pb2:['Aiškūs paaiškinimai','Clear explanations'],abt:['apie','about'],vH:['Pirmas vizitas, žingsnis po žingsnio','Your first visit, step by step'],v1:['Užsiregistruojate','You book'],v1p:['Internetu arba telefonu. Pasirenkate gydytoją ir Jums patogų laiką.','Online or by phone. You pick the dentist and a time that suits you.'],v2:['Apžiūra ir pokalbis','A check-up and a talk'],v2p:['Gydytojas apžiūri dantis ir paprastai paaiškina, ką mato.','The dentist checks your teeth and tells you in plain words what they see.'],v3:['Sprendžiate Jūs','You decide'],v3p:['Gaunate gydymo planą. Ką daryti toliau, nusprendžiate patys.','You get a treatment plan. What happens next is your call.'],wkd:['Dirbame pirmadienį–penktadienį','Open Monday to Friday'],mapO:['Atidaryti žemėlapį','Open the map'],heroP:['Maža šeimos klinika Šilainiuose, Kaune. Čia Jus pasitiks du gydytojai, kurie gydo švelniai ir viską aiškiai paaiškina.','A small family clinic in Šilainiai, Kaunas. Two dentists will meet you here. They treat gently and explain everything clearly.'],stH:['Gydome švelniai ir viską aiškiai paaiškiname.','We treat gently and explain everything clearly.'],stP:['Taip apie mus dažniausiai atsiliepia pacientai. Prieš pradėdami gydymą, papasakojame, ką ir kodėl darysime.','This is what patients say about us most often. Before we start, we tell you what we will do and why.'],stL:['Skaityti atsiliepimus „Google“','Read the reviews on Google'],tmH:['Susipažinkite su gydytojais','Meet the dentists'],tmP:['Ilgametė patirtis dantų gydymo srityje leido ne tik pakelti paslaugų kokybę, bet ir suburti puikų kolektyvą.','Many years in dentistry let us raise the quality of care and build a great team.'],svH3:['Ką mes gydome','What we treat'],svP3:['Nuo pirmos konsultacijos iki protezavimo. Jei nežinote, ko Jums reikia, pradėkite nuo konsultacijos.','From a first consultation to prosthetics. If you are not sure what you need, start with a consultation.'],frH:['Laisvi laikai','Free times'],frP:['Žali langeliai laisvi. Paspauskite vieną ir užsiregistruokite, arba tiesiog paskambinkite.','Green boxes are free. Click one to book, or just call us.'],about0:['apie','about'],lead2:['Žemiau matote dienos grafiką. Geltoni langeliai laisvi. Paspauskite vieną ir užsiregistruokite.','Below is the day plan. Yellow boxes are free. Click one to book.'],bH:['Laisvi laikai','Free times'],noneT:['Šią dieną laisvų laikų nebėra','No free times left on this day'],nowW:['Dabar','Now'],waitAb:['laukimas apie','the wait is about'],lgF:['Laisva. Spauskite ir registruokitės','Free. Click to book'],lgT:['Užimta','Taken'],lgL:['Pietų pertrauka','Lunch break'],say1:['Dabar laukiama apie','Right now the wait is about'],sayC:['Šiuo metu nedirbame.','We are closed right now.'],sayQ:['Eilėje','In the queue'],sayF:['Šiandien dar laisvų laikų','Free times left today'],hcap:['Kiek paprastai laukiama kiekvieną darbo dienos valandą.','How long the wait usually is at each hour of a working day.'],svH2:['Paslaugos ir kainos','Services and prices'],svN:['Kainos pavyzdinės. Tikslią kainą gydytojas pasako po apžiūros.','Prices are samples. The doctor tells you the exact price after a check-up.'],reg:['Registruotis','Book'],docH:['Gydytojai','Doctors'],expS:['metų patirtis','years of experience'],longer:['Šiai paslaugai reikia daugiau laiko. Pasirinkite kitą laiką.','This service needs more time. Please pick another time.'],n1:['Laukimo laikas','Waiting time'],n2:['Paslaugos','Services'],n3:['Gydytojai','Doctors'],n4:['Apie mus','About'],n5:['Kontaktai','Contact'],
+book:['Registruotis vizitui','Book a visit'],bookS:['Registruotis','Book now'],my:['Mano vizitai','My visits'],
+open:['Dabar dirbame','Open now'],closed:['Šiuo metu nedirbame','Closed now'],until:['iki','until'],opens:['Atsidarome','We open'],
+h1a:['Geriausias pasirinkimas Jūsų','The best choice for your'],h1b:['naujai šypsenai','new smile'],
+lead:['Mūsų odontologai yra draugiški ir paslaugūs. Užsiregistruokite internetu per minutę ir iš anksto matykite, kiek teks laukti.','Our dentists are friendly and caring. Book online in a minute and see the waiting time before you come.'],
+call:['Skambinti','Call us'],
+s1:['Laukimas dabar','Wait right now'],s2:['Artimiausias laikas','Next free slot'],s3:['Darbo laikas','Opening hours'],hrs:['I–V 8:00–20:00','Mon–Fri 8:00–20:00'],
+min:['min','min'],today:['Šiandien','Today'],tomorrow:['Rytoj','Tomorrow'],
+c1:['Laukimas dabar','Wait now'],c2:['Registracija internetu','Online booking'],c2b:['24/7, per 1 minutę','24/7, in 1 minute'],
+yrs:['m. patirtis','yrs experience'],
+lvE:['Gyvai iš klinikos','Live from the clinic'],lvH:['Kiek dabar teks laukti?','How long is the wait now?'],lvP:['Matykite eilę dar neišėję iš namų ir pasirinkite ramiausią laiką.','See the queue before you leave home and pick the quietest time.'],
+lv1:['Vidutinis laukimas','Average wait'],upd:['Atnaujinta','Updated'],lvA:['Trumpas','Short'],lvB:['Ilgas','Long'],
+q1:['Laukia eilėje','In the queue'],q2:['Dirba gydytojų','Doctors working'],q3:['Laisvų laikų šiandien','Free slots today'],
+lv2:['Gydytojai dabar','Doctors now'],busy:['Su pacientu iki','With a patient until'],freeNow:['Laisva dabar','Free now'],off:['Šiuo metu nedirba','Not working now'],nextF:['Artimiausias laikas','Next free slot'],
+lv3:['Kada ramiausia?','When is it quiet?'],lv3s:['Įprasta darbo diena','A typical weekday'],quiet:['Ramiausia paprastai būna','It is usually quietest'],
+sample:['Pavyzdiniai duomenys koncepcijai. Tikroje svetainėje jie ateitų iš klinikos registracijos sistemos.','Sample data for the concept. On the real site it would come from the clinic booking system.'],
+svE:['Paslaugos','Services'],svH:['Mūsų teikiamos paslaugos','Our services'],svP:['Pasirinkite paslaugą ir iškart matykite laisvus laikus.','Pick a service and see free times right away.'],
+from:['nuo','from'],pick:['Rinktis laiką','Choose a time'],
+howE:['Kaip tai veikia','How it works'],howH:['Vizitas be laukimo eilėje','A visit without the queue'],
+hw1:['Pasirinkite paslaugą','Pick a service'],hw1p:['Nuo konsultacijos iki protezavimo.','From a consultation to prosthetics.'],
+hw2:['Pasirinkite gydytoją ir laiką','Pick a doctor and time'],hw2p:['Matote tik tikrai laisvus laikus.','You only see times that are free.'],
+hw3:['Gaukite patvirtinimą','Get your confirmation'],hw3p:['Su priminimu SMS žinute ir el. paštu.','With a reminder by SMS and email.'],
+hw4:['Sekite eilę vizito dieną','Follow the queue on the day'],hw4p:['Matykite, kiek pacientų prieš Jus.','See how many patients are before you.'],
+dE:['Mūsų personalas','Our team'],dH:['Gydytojai, kuriais pasitikima','Doctors you can trust'],
+role1:['Gydytoja odontologė','Dentist'],role2:['Gydytojas odontologas','Dentist'],
+exp:['Patirtis','Experience'],years:['metų','years'],lic:['Licencija','Licence'],bookWith:['Registruotis pas gydytoją','Book with this doctor'],
+abE:['Apie mus','About us'],abH:['Sukursime specialiai Jums pritaikytą šypseną','We will create a smile made just for you'],
+ab1:['Stengiamės, jog apsilankymai pas mus būtų kuo malonesni, ir dedame visas pastangas, kad sukurtume draugišką, prieinamą atmosferą visoms amžiaus grupėms.','We do our best to make every visit pleasant and to keep a friendly, welcoming place for all ages.'],
+ab2:['Mūsų tikslas – teikti nuoseklios kokybės odontologinę priežiūrą visiems pacientams, naudojant naujausius gydymo metodus ir medžiagas.','Our goal is steady, quality dental care for every patient, with the latest methods and materials.'],
+t1:['Ilgametė patirtis','Many years of experience'],t2:['Naujausi gydymo metodai','The latest treatment methods'],t3:['Patogus privažiavimas ir parkavimas','Easy access and parking'],t4:['Visai šeimai','For the whole family'],
+urH:['Skauda dantį?','Toothache?'],urP:['Parodysime artimiausią laisvą laiką pas bet kurį gydytoją. Užtruks pusę minutės.','We will show the nearest free time with any doctor. It takes half a minute.'],urB:['Artimiausias laisvas laikas','Nearest free time'],
+ctE:['Kontaktai','Contact'],ctH:['Odontologijos klinika arčiau namų','A dental clinic close to home'],
+adr:['Adresas','Address'],ph:['Telefonas','Phone'],wh:['Darbo laikas','Opening hours'],wk:['Savaitgaliais nedirbame','Closed on weekends'],map:['Rodyti žemėlapyje','Show on map'],
+fH:['Užpildykite formą ir mes su Jumis susisieksime!','Fill in the form and we will get back to you!'],
+fn:['Vardas','First name'],ln:['Pavardė','Last name'],em:['El. paštas','Email'],msg:['Jūsų pranešimas','Your message'],send:['Siųsti','Send'],sent:['Ačiū! Demonstracijoje žinutė nesiunčiama.','Thank you! In this demo the message is not sent.'],
+f1:['Rūpinamės Jūsų ir Jūsų šeimos sveikata!','We care for you and your family!'],fInfo:['Informacija','Information'],priv:['Privatumo politika','Privacy policy'],cpr:['Visos teisės saugomos','All rights reserved'],by:['Svetainės koncepcija:','Website concept by'],
+/* wizard */
+w1:['Paslauga','Service'],w2:['Gydytojas','Doctor'],w3:['Data ir laikas','Date and time'],w4:['Jūsų duomenys','Your details'],w5:['Patvirtinimas','Confirmation'],
+wT:['Registracija vizitui','Book a visit'],q_s:['Kokios paslaugos reikia?','Which service do you need?'],q_d:['Pas kurį gydytoją?','Which doctor?'],q_t:['Pasirinkite datą ir laiką','Pick a date and time'],q_f:['Kaip su Jumis susisiekti?','How can we reach you?'],
+any:['Bet kuris gydytojas','Any doctor'],anyS:['Parinksime anksčiausią laiką','We pick the earliest time'],
+dur:['Trukmė','Duration'],price:['Kaina','Price'],free:['laisva','free'],noSl:['Šią dieną laisvų laikų nėra. Pasirinkite kitą dieną.','No free times on this day. Please pick another day.'],
+am:['Rytas','Morning'],pm:['Diena','Afternoon'],ev:['Vakaras','Evening'],
+tel:['Telefonas','Phone'],first:['Tai pirmas mano vizitas klinikoje','This is my first visit to the clinic'],sms:['Priminti SMS žinute dieną prieš vizitą','Remind me by SMS the day before'],
+agree:['Sutinku, kad mano duomenys būtų naudojami registracijai','I agree that my data is used for the booking'],noteL:['Pastaba gydytojui (neprivaloma)','Note for the doctor (optional)'],
+eN:['Įveskite vardą','Please enter your name'],eP:['Įveskite teisingą telefono numerį','Please enter a valid phone number'],eE:['Neteisingas el. pašto adresas','This email does not look right'],eA:['Reikalingas sutikimas','Please tick the box'],
+back:['Atgal','Back'],next:['Toliau','Next'],confirm:['Patvirtinti registraciją','Confirm booking'],
+okH:['Jūs užregistruoti!','You are booked!'],okP:['Patvirtinimą išsiųstume SMS žinute ir el. paštu.','We would send the confirmation by SMS and email.'],
+code:['Vizito kodas','Visit code'],when:['Kada','When'],where:['Kur','Where'],ics:['Įtraukti į kalendorių','Add to calendar'],seeMy:['Mano vizitai','My visits'],
+early:['Atvykite 5 min. anksčiau. Vizito dieną galėsite sekti eilę.','Please come 5 minutes early. On the day you can follow the queue.'],
+demoN:['Demonstracija: duomenys lieka tik Jūsų naršyklėje.','Demo: your data stays only in your browser.'],
+/* visits */
+noV:['Vizitų dar nėra','No visits yet'],noVp:['Užsiregistruokite ir vizitas atsiras čia.','Book a visit and it will show up here.'],
+inT:['Liko','In'],d:['d.','d'],h:['val.','h'],past:['Įvykęs vizitas','Past visit'],cancel:['Atšaukti','Cancel'],resch:['Perkelti','Reschedule'],canc:['Vizitas atšauktas','Visit cancelled'],
+trk:['Eilė dabar','Queue now'],before:['Prieš Jus pacientų','Patients before you'],start:['Numatoma pradžia','Expected start'],onTime:['Gydytojas dirba pagal grafiką','The doctor is on time'],late:['Vėluojama apie','Running about'],lateB:['min.','min late'],
+saved:['Vizitas išsaugotas','Visit saved'],moved:['Vizitas perkeltas','Visit moved']
+};
+let lang=(()=>{try{return localStorage.getItem('ts_lang')||'lt'}catch(e){return 'lt'}})();
+Object.assign(T,{
+demo:['„Tavo šypsena“ svetainės koncepcija, sukurta „Oaklines“. Laisvi laikai yra pavyzdiniai. Registracijos niekur nesiunčiamos.','Website concept for Tavo šypsena by Oaklines. Free times are samples. Bookings are not sent anywhere.'],
+hrs:['I–V 9:00–20:00','Mon–Fri 9:00–20:00'],wk:['Savaitgaliais skubi pagalba','Weekends: emergency care'],
+rJ:['Gydytoja-odontologė','Dentist'],rA:['Gydytojas odontologas-chirurgas','Dentist and oral surgeon'],rG:['Burnos higienistė','Dental hygienist'],
+w2:['Specialistas','Specialist'],q_d:['Pas kurį specialistą?','Which specialist?'],any:['Bet kuris specialistas','Any specialist'],bookWith:['Registruotis','Book a visit'],noteL:['Pastaba specialistui (neprivaloma)','Note for the specialist (optional)'],
+early:['Atvykite 5 min. anksčiau. Pas mus nemokamas ir saugus automobilio parkavimas.','Please come 5 minutes early. Parking at the clinic is free and safe.'],
+nTeam:['Komanda','Team'],nPrice:['Kainos','Prices'],nTlk:['TLK','TLK cover'],nRev:['Atsiliepimai','Reviews'],
+h1:['Odontologijos klinika pačiame Kauno centre','A dental clinic in the very centre of Kaunas'],
+heroP:['Profesionalūs gydytojai, naujausia japoniška įranga ir aukščiausi standartai. Dirbame lanksčiu grafiku ir užtikriname konkurencingas kainas.','Professional dentists, the newest Japanese equipment and high standards. Flexible hours and fair prices.'],
+o1s:['Tik','Only'],o1h:['Rentgeno nuotrauka','Dental X-ray'],o1p:['Viena mažiausių kainų Kaune!','One of the lowest prices in Kaunas!'],
+o2s:['Nuo','From'],o2h:['Burnos higiena','Oral hygiene'],o2p:['Jūsų sveikesnė, baltesnė šypsena','A healthier, whiter smile'],
+o3s:['Priėmimas per','Seen within'],o3b:['24 val.','24 h'],o3h:['Skubi pagalba','Emergency care'],o3p:['Teikiama visomis savaitės dienomis!','Every day of the week!'],
+emH:['Suskaudo dantį ir nebegalite kentėti?','A toothache and you cannot wait?'],
+emP:['Reikia greitai pakliūti pas odontologą? Odontologijos klinika „Tavo šypsena“ tokiais atvejais teikia skubią odontologinę pagalbą. Stengiamės kiekvieną pacientą priimti kaip galima greičiau.','Need to see a dentist fast? Tavo šypsena gives emergency dental care. We try to see every patient as soon as we can.'],
+callL:['Skambinkite','Call'],
+e1b:['24 val.','24 h'],e1:['Garantuojame, kad būsite priimtas per 24 val. nuo skambučio','We promise to see you within 24 hours of your call'],
+e2b:['7 d.','7 days'],e2:['Teikiama visomis savaitės dienomis*','Every day of the week*'],
+e3:['Skubiai odontologinei pagalbai taikomas 50 % antkainis','Emergency care has a 50% surcharge'],
+eNt:['*Skubi odontologinė pagalba neteikiama tik valstybinių švenčių metu.','*Not on public holidays.'],
+tmH:['Susipažinkite su komanda','Meet the team'],tmP:['Trys specialistai, pas kuriuos galite registruotis internetu.','Three specialists you can book online.'],
+bJ:['Gydytoja odontologė yra sukaupusi 20-ies metų darbo patirtį, garsėja darbštumu, kruopštumu ir atsidavimu profesijai. Klinikoje dirba nuo įkūrimo.','Twenty years of experience. Known for hard work, care and love for the job. With the clinic since it opened.'],
+qA:['„Labai rūpestingas, švelnus ir kruopštus. Atsakė į visus klausimus, išsamiai papasakojo kokia problema ir kas bus daroma.“','“Very caring, gentle and careful. He answered every question and explained the problem and the plan in detail.”'],qAc:['Pacientės Martos atsiliepimas','From patient Marta'],
+bG:['Profesionali burnos higienistė, ypatingai pamėgta mūsų klinikos lankytojų. Puikiai įvaldžiusi „Air Flow“ sistemą.','A professional hygienist and a favourite of our patients. Works with the Air Flow system.'],
+lic:['Licencija','Licence'],frP:['Mėlyni langeliai laisvi. Paspauskite vieną ir užsiregistruokite, arba tiesiog paskambinkite.','Blue cells are free. Click one to book, or just call.'],
+svH:['Paslaugos ir kainos','Services and prices'],svP:['Procedūrų kainos priklauso nuo darbų sudėtingumo ir apimties. Galutinė kaina tikslinama konsultacijos metu.','Prices depend on how complex the work is. The final price is set at the consultation.'],
+tik:['tik','only'],nuo:['nuo','from'],otH:['Kitos paslaugos','Other services'],otN:['Šių paslaugų kaina tikslinama konsultacijos metu.','The price of these services is set at the consultation.'],payH:['Atsiskaitymo būdai','Ways to pay'],
+pay1:['Grynaisiais','Cash'],pay2:['Banko pavedimu','Bank transfer'],pay3:['BTA sveikatos draudimu','BTA health insurance'],pay4:['Išsimokėtinai su General Financing','Instalments with General Financing'],
+kH:['Dirbame su TLK','We work with the TLK health fund'],kP:['Reikia protezų? Pensininkams, neįgaliesiems ir vaikams iki 18 m. teritorinės ligonių kasos kompensuoja iki 1 910,49 EUR dantų protezams įsigyti.','Need dentures? For pensioners, people with disabilities and children under 18, the regional health fund (TLK) pays up to 1,910.49 EUR towards dentures.'],
+kUp:['Kompensuojama iki','Cover up to'],kWho:['Kas Jūs?','Who are you?'],k_pen:['Pensininkas','Pensioner'],k_ned:['(Iš dalies) nedarbingas','(Partly) unable to work'],k_vai:['Vaikas iki 18 m.','Child under 18'],k_onk:['Po onkologinės ligos gydymo','After cancer treatment'],
+kNote:['Ar TLK kompensuos protezavimo išlaidas, nustatys Jūsų gydytojas odontologas.','Your dentist decides if TLK will cover the cost.'],
+kS1:['Pradžia','The start'],kS1p:['Nueikite pas savo gydytoją odontologą poliklinikoje, kurioje esate prisirašęs. Jis nustatys, ar tenkinate TLK reikalavimus, ir išrašys formą Nr. 027/a.','Go to the dentist at the clinic where you are registered. They check if you meet the TLK rules and give you form No. 027/a.'],
+kS2:['Pirmasis laiškas','The first letter'],kS2p:['Jūs įrašytas į laukiančiųjų sąrašus. Jau galite protezuotis pas mus: sumokate pilną kainą, o kompensuojamą sumą TLK grąžins, kai ateis Jūsų eilė.','You are on the waiting list. You can already get dentures with us: you pay the full price and TLK pays you back when your turn comes.'],
+kS3:['Antrasis laiškas','The second letter'],kS3p:['Jūsų eilė atėjo. Padengiate tik kainų skirtumą (jei toks bus), o kompensuojamą sumą už Jus padengs TLK.','Your turn has come. You pay only the difference, if there is one. TLK pays the rest.'],
+kC:['Turite laišką iš TLK?','Got a letter from TLK?'],kB:['Registruotis konsultacijai','Book a consultation'],
+n1:['metai patirties','years of experience'],n2:['aplankytos konferencijos','conferences attended'],n3:['sutvarkytų dantų','teeth treated'],n4:['pacientai kasdien','patients every day'],
+rvH:['Pacientų atsiliepimai','What patients say'],rvN:['','Reviews are shown in the original Lithuanian.'],
+gH:['Norite apsižvalgyti?','Want to look around?'],gP:['Štai kelios nuotraukos.','Here are a few photos.'],
+cH:['Apsisprendėte apsilankyti?','Ready to visit?'],cP:['Patogiai registruokitės internetu.','Book online in a minute.'],
+ctK:['Kontaktai','Contact'],arT:['Viešuoju transportu','By public transport'],arTp:['Stotelė „Autobusų stotis“. Autobusai 3, 6A, 6G, 18, 23, 29, 34, 35, 38, 39, 42, 43, 47. Troleibusai 1, 4, 5, 7, 13, 14, 15, 16.','Stop “Autobusų stotis”. Buses 3, 6A, 6G, 18, 23, 29, 34, 35, 38, 39, 42, 43, 47. Trolleybuses 1, 4, 5, 7, 13, 14, 15, 16.'],
+arC:['Automobiliu','By car'],arCp:['Pas mus nemokamas ir saugus automobilio parkavimas.','Free and safe parking at the clinic.'],
+lun:['pietūs 13–14','lunch 13–14'],emg:['skubi pagalba','emergency care'],
+fAb:['Profesionalių gydytojų, naujausios japoniškos įrangos ir aukščiausių standartų derinys pačiame Kauno centre.','Professional dentists, the newest Japanese equipment and high standards in the very centre of Kaunas.'],
+fCo:['Įmonės kodas','Company code'],fLi:['Licencijos nr.','Licence no.'],fReq:['Rekvizitai','Company details']
+});
+const t=k=>T[k]?T[k][lang==='lt'?0:1]:k;
+/* ---------- data ---------- */
+const I={tooth:'<path d="M8 3c-2.5 0-4 2-4 4.5 0 2 .8 3 1.2 5 .5 2.500 .6 8.500 2.300 8.500 1.500 0 1.200-5 4.500-5s3 5 4.500 5c1.700 0 1.800-6 2.300-8.500.4-2 1.200-3 1.200-5C20 5 18.500 3 16 3c-1.500 0-2.500 1-4 1S9.500 3 8 3z"/>',root:'<path d="M8 3c-2.500 0-4 2-4 4.500 0 2 .8 3 1.200 5 .5 2.500 .6 8.500 2.300 8.500 1.500 0 1.200-5 4.500-5s3 5 4.500 5c1.700 0 1.800-6 2.300-8.500.4-2 1.200-3 1.200-5C20 5 18.500 3 16 3c-1.500 0-2.500 1-4 1S9.500 3 8 3z"/><path d="M12 8v6M9.500 10.500l2.500-2.500 2.500 2.500"/>',spark:'<path d="M12 3l1.800 5.200L19 10l-5.200 1.800L12 17l-1.800-5.200L5 10l5.200-1.800z"/><path d="M19 15l.7 2.300L22 18l-2.300.7L19 21l-.7-2.300L16 18l2.300-.7z"/>',plus:'<rect x="4" y="4" width="16" height="16" rx="5"/><path d="M12 8.500v7M8.500 12h7"/>',smile:'<circle cx="12" cy="12" r="9"/><path d="M8.500 14a4.500 4.500 0 0 0 7 0"/><path d="M9 9.500h.01M15 9.500h.01"/>',wave:'<path d="M3 9c2-3 4-3 6 0s4 3 6 0 4-3 6 0"/><path d="M3 15c2-3 4-3 6 0s4 3 6 0 4-3 6 0"/>',crown:'<path d="M4 18h16l1-10-5 4-4-7-4 7-5-4z"/><path d="M4 21h16"/>',chat:'<path d="M4 5h16v11H9l-5 4z"/><path d="M8 9.500h8M8 12.500h5"/>',clock:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',cal:'<rect x="4" y="5" width="16" height="15" rx="3"/><path d="M4 10h16M9 3v4M15 3v4"/>',pin:'<path d="M12 21s-7-6.200-7-11a7 7 0 0 1 14 0c0 4.800-7 11-7 11z"/><circle cx="12" cy="10" r="2.500"/>',tel:'<path d="M5 4h4l2 5-2.500 1.500a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/>',user:'<circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.500-7 8-7s8 3 8 7"/>',bulb:'<path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.500c.7.7 1 1.500 1 2.500h6c0-1 .3-1.800 1-2.500A6 6 0 0 0 12 3z"/>'};
+Object.keys(I).forEach(k=>I[k]=I[k].replace(/(\d)\.500/g,'$1.5').replace(/\.200/g,'.2').replace(/\.800/g,'.8').replace(/\.700/g,'.7').replace(/\.300/g,'.3'));
+const ic=(n,c)=>`<svg class="${c||'ico'}" viewBox="0 0 24 24">${I[n]}</svg>`;
+const SV=[
+ {id:'apz',ic:'chat',n:['Profilaktinė apžiūra','Check-up'],d:['Profesionali specialisto apžiūra ir konsultacija.','A check-up and a talk with the dentist.'],m:30,pr:['tik','10 €']},
+ {id:'hig',ic:'spark',n:['Burnos higiena','Oral hygiene'],d:['Pašalina apnašas, balina dantis, padeda išvengti ligų.','Removes plaque, brightens teeth and helps prevent disease.'],m:60,pr:['nuo','59 €']},
+ {id:'rnt',ic:'plus',n:['Dentalinė rentgeno nuotrauka','Dental X-ray'],d:['Aukščiausia japoniška kokybė. Kaina mažesnė nei daugelyje kitų Kauno klinikų.','Top Japanese quality. A lower price than at most other clinics in Kaunas.'],m:30,pr:['tik','9 €']},
+ {id:'sil',ic:'crown',n:['Danties padengimas silantais','Sealants'],d:['Apsaugo vaiko dantis augimo laikotarpiu. Po procedūros vaiko laukia dovanėlė.','Protects a child’s teeth while they grow. A small gift waits after the visit.'],m:30,pr:['nuo','9 €']},
+ {id:'plo',ic:'tooth',n:['Dantų gydymas ir plombavimas','Treatment and fillings'],d:['Bendrosios praktikos dantų gydymas ir plombavimas.','General dental treatment and fillings.'],m:45},
+ {id:'vai',ic:'smile',n:['Vaikų dantų gydymas','Children’s teeth'],d:['Vaikų dantų gydymas ir priežiūra.','Treatment and care for children’s teeth.'],m:30},
+ {id:'bal',ic:'spark',n:['Dantų balinimas','Teeth whitening'],d:['Jūsų sveikesnė, baltesnė šypsena.','A healthier, whiter smile.'],m:60},
+ {id:'chi',ic:'plus',n:['Burnos chirurgija ir dantų šalinimas','Oral surgery and extractions'],d:['Burnos chirurgija ir dantų šalinimas pas gydytoją chirurgą.','Oral surgery and extractions with the surgeon.'],m:45},
+ {id:'imp',ic:'root',n:['Implantavimas','Implants'],d:['Pažangiausias prarastų dantų atstatymo metodas.','The most advanced way to replace lost teeth.'],m:30},
+ {id:'pro',ic:'crown',n:['Dantų protezavimas','Dentures and prosthetics'],d:['TLK kompensuoja iki 1 910,49 EUR dantų protezams įsigyti.','TLK pays up to 1,910.49 EUR towards dentures.'],m:45}
+];
+const DOC=[
+ {id:'jo',n:'Jurgita Oniūnienė',r:'rJ',ini:'JO',img:'img/av-jo.svg',l:'OPL-02772',sv:['apz','rnt','sil','plo','vai','pro'],sp:[['Dantų gydymas','General dentistry'],['Plombavimas','Fillings'],['Vaikų dantų gydymas','Children’s teeth']]},
+ {id:'ai',n:'Andrius Ivanauskas',r:'rA',ini:'AI',img:'img/av-ai.svg',l:'OPL-05793',sv:['chi','imp'],sp:[['Burnos chirurgija','Oral surgery'],['Implantavimas','Implants'],['Dantų šalinimas','Extractions']]},
+ {id:'gs',n:'Greta Stonikaitė',r:'rG',ini:'GS',img:'img/av-gs.svg',l:'BPL-08730',sv:['hig','bal'],sp:[['Burnos higiena','Oral hygiene'],['Dantų balinimas','Whitening']]}
+];
+const elig=()=>(typeof B!=='undefined'&&B&&B.sv)?DOC.filter(x=>x.sv.includes(B.sv)):DOC;
+const REV=[
+ ['Darbe suskaudo dantį, vakare viskas jau buvo sutvarkyta. Skubi odontologinė pagalba mane išgelbėjo. Ačiū!','Ingrida','Pardavimų vadybininkė'],
+ ['Noriu nuoširdžiai padėkoti „Tavo šypsena“ gydytojai odontologei Jurgitai Oniūnienei už nuoširdų ir kruopštų gydymą ir man suteiktą galimybę vėl plačiai šypsotis… Esu be galo laiminga!!!','Violeta Mikalauskaitė',''],
+ ['Viskas labai patiko. Ypatingai draugiškos gydytojos ir seselės. Pabaigoje mano sūnus buvo maloniai nustebintas dovanėle. Puikiai!','Birutė','Mokytoja'],
+ ['Labai džiaugiuosi šia įstaiga. Profesionalūs specialistai ir nuoširdus aptarnavimas. Dėkoju.','Monika','Psichologė'],
+ ['Laiko Lietuvoje turėjau nedaug, bet gydytojos buvo ypatingai produktyvios. 100% patenkintas!','Paulius','Pardavėjas'],
+ ['Ilgametė mano odontologė (dar ir bendravardė), net nekilo minties keisti… niekad.','Jurgita','Verslininkė']
+];
+const A3=[['Mažiau kaip 10 funkciškai visaverčių antagonistinių dantų porų','Fewer than 10 working pairs of opposing teeth'],['Didesnis nei II laipsnio patologinis visų dantų nudilimas','Heavy wear of all teeth (above grade II)'],['Bedantis apatinis žandikaulis 4, 5 ir 6 dantų srityje mažesnio nei 12 mm aukščio','A toothless lower jaw under 12 mm high in the area of teeth 4, 5 and 6']];
+const TLK={pen:[[A3[0],'620,92 €'],[A3[1],'620,92 €'],[A3[2],'1 910,49 €']],ned:[[A3[0],'620,92 €'],[A3[1],'620,92 €'],[A3[2],'1 910,49 €']],
+ vai:[[['Kramtymo funkcija dar vystosi, protezuojama laikinais dantų protezais','Chewing is still developing, temporary dentures are used'],'316,88 €'],[['Kramtymo sistema iš esmės susiformavo, protezuojama ilgalaikių medžiagų protezais','Chewing is mostly formed, long-term dentures are used'],'1 910,49 €']],
+ onk:[[['Po spindulinio ar chemoterapinio gydymo liko mažiau kaip 10 funkciškai visaverčių antagonistinių dantų porų','After radiation or chemotherapy, fewer than 10 working pairs of opposing teeth are left'],'iki 620,92 €'],[['Atlikta burnos ertmės, veido ir žandikaulių operacija','After surgery of the mouth, face or jaw'],'iki 1 910,49 €']]};
+let tlkC='pen';
+function tlkDraw(){const el=$('#zkp');if(!el)return;const L=lang==='lt'?0:1;el.innerHTML=`<h3>${t('kWho')}</h3><div class="zkt">${Object.keys(TLK).map(k=>`<button class="${k===tlkC?'on':''}" data-act="tlk" data-k="${k}">${t('k_'+k)}</button>`).join('')}</div>${TLK[tlkC].map(r=>`<div class="zkr"><span>${r[0][L]}</span><b>${L?r[1].replace('iki','up to'):r[1]}</b></div>`).join('')}<p class="zkn">${t('kNote')}</p>`}
+function counts(){document.querySelectorAll('.zng b[data-n]').forEach(b=>{const n=+b.dataset.n,suf=b.dataset.s||'',fm=x=>String(x).replace(/\B(?=(\d{3})+$)/g,' ')+suf;if(!xio){b.textContent=fm(n);return}b.textContent=fm(0);const o=new IntersectionObserver(es=>{if(es[0].isIntersecting){o.disconnect();const t0=performance.now();(function f(x){const p=Math.min(1,Math.max(0,(x-t0)/1700)),e=1-Math.pow(1-p,3);b.textContent=fm(Math.round(n*e));if(p<1)requestAnimationFrame(f)})(t0)}},{threshold:.4});o.observe(b)})}
+const sv=id=>SV.find(s=>s.id===id),doc=id=>DOC.find(d=>d.id===id);
+/* ---------- time + slots (sample logic) ---------- */
+const now=()=>new Date(new Date().toLocaleString('en-US',{timeZone:'Europe/Vilnius'}));
+const p2=n=>String(n).padStart(2,'0');
+const dk=d=>d.getFullYear()+'-'+p2(d.getMonth()+1)+'-'+p2(d.getDate());
+const fromK=k=>{const a=k.split('-');return new Date(+a[0],+a[1]-1,+a[2])};
+const addD=(d,n)=>{const x=new Date(d);x.setDate(x.getDate()+n);return x};
+const hash=s=>{let h=2166136261;for(let i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,16777619)}return h>>>0};
+const SL=[];for(let m=540;m<1200;m+=30)SL.push(m);
+const hm=m=>p2(Math.floor(m/60))+':'+p2(m%60);
+const isWork=d=>d.getDay()>=1&&d.getDay()<=5;
+const openNow=n=>isWork(n)&&n.getHours()>=9&&n.getHours()<20;
+let visits=(()=>{try{return JSON.parse(localStorage.getItem('ts_visits'))||[]}catch(e){return[]}})();
+const saveV=()=>{try{localStorage.setItem('ts_visits',JSON.stringify(visits))}catch(e){}};
+function slotFree(d,key,m,skip){const n=now(),day=fromK(key);if(!isWork(day))return false;if(m===780||m===810)return false;
+ if(key===dk(n)&&m<=n.getHours()*60+n.getMinutes()+15)return false;if(key<dk(n))return false;
+ if(visits.some(v=>v.id!==skip&&v.doc===d&&v.date===key&&m>=v.time&&m<v.time+v.dur))return false;
+ const off=Math.round((day-fromK(dk(n)))/864e5),load=off===0?66:off<=3?58:off<=7?50:42;
+ return hash(d+key+m)%100>=load}
+function freeFor(d,key,dur,skip){const need=Math.ceil(dur/30);return SL.filter(m=>{for(let i=0;i<need;i++){const x=m+i*30;if(x>=1200||!slotFree(d,key,x,skip))return false}return true})}
+function freeAny(key,dur,skip){const o={};elig().forEach(d=>freeFor(d.id,key,dur,skip).forEach(m=>{if(!(m in o))o[m]=d.id}));return o}
+function nextFree(d,dur){const n=now();for(let i=0;i<30;i++){const key=dk(addD(n,i));const f=d?freeFor(d,key,dur||30):Object.keys(freeAny(key,dur||30)).map(Number).sort((a,b)=>a-b);if(f.length)return{date:key,time:f[0],doc:d||freeAny(key,dur||30)[f[0]]}}return null}
+const CURVE=[9,14,19,22,17,8,6,9,13,18,21,14];
+function waitNow(){const n=now();if(!openNow(n))return null;const h=n.getHours(),k=dk(n);const w=Math.max(2,CURVE[h-9]+(hash(k+h+Math.floor(n.getMinutes()/10))%7)-3);return{w,q:Math.max(0,Math.round(w/7)),h}}
+function dayLabel(key,long){const n=now();if(key===dk(n))return t('today');if(key===dk(addD(n,1)))return t('tomorrow');const d=fromK(key);if(long)return d.toLocaleDateString(lang==='lt'?'lt-LT':'en-GB',{weekday:'long',day:'numeric',month:'long'});return lang==='lt'?['Sk','Pr','An','Tr','Kt','Pn','Št'][d.getDay()]+', '+d.toLocaleDateString('lt-LT',{month:'long',day:'numeric'}):d.toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short'})}
+const fullDate=key=>fromK(key).toLocaleDateString(lang==='lt'?'lt-LT':'en-GB',{weekday:'long',day:'numeric',month:'long'});
+function nextOpen(){let n=now(),d=new Date(n);if(isWork(n)&&n.getHours()<9)return t('today')+' 9:00';for(let i=1;i<8;i++){d=addD(n,i);if(isWork(d))return dayLabel(dk(d))+' 9:00'}}
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=s=>document.querySelector(s);
+/* ---------- page ---------- */
+let bd=null,firstBoard=true;
+const bio=matchMedia('(prefers-reduced-motion: reduce)').matches?null:new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){bio.disconnect();x.target.classList.add('anim');setTimeout(()=>x.target.classList.remove('anim'),1200)}}),{threshold:.35});
+const pat=n=>lang==='lt'?n+' '+(n%10===1&&n%100!==11?'pacientas':n%10>=2&&(n%100<10||n%100>=20)?'pacientai':'pacientų'):n+' '+(n===1?'patient':'patients');
+function boardDays(){const n=now();let st=new Date(n);if(!isWork(n)||n.getHours()>=20){do{st=addD(st,1)}while(!isWork(st))}const a=[];let d=new Date(st);while(a.length<5){if(isWork(d))a.push(dk(d));d=addD(d,1)}return a}
+function board(){const el=$('#board');if(!el)return;const n=now(),days=boardDays();if(!bd||!days.includes(bd))bd=days[0];
+ const isT=bd===dk(n),w=waitNow(),mins=n.getHours()*60+n.getMinutes(),pos=isT&&w?(mins-540)/660*100:null;
+ const wd=lang==='lt'?['Sk','Pr','An','Tr','Kt','Pn','Št']:['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+ const rows=DOC.map(d=>{const cur=Math.floor(mins/30)*30,busy=isT&&w&&!slotFree(d.id,bd,cur)&&cur!==780&&cur!==810;
+  const st=isT&&w?(busy?`<small>${t('busy')} ${hm(cur+30)}</small>`:`<small class="fr">${t('freeNow')}</small>`):`<small>${t(d.r)}</small>`;
+  return `<div class="br"><div class="bdr"><img src="${d.img}" alt=""><div><b>${d.n}</b>${st}</div></div><div class="bl">${(()=>{const f=SL.filter(m=>m!==780&&m!==810&&slotFree(d.id,bd,m));return f.length?f.map(m=>`<button class="tm" data-act="slot" data-doc="${d.id}" data-k="${bd}" data-m="${m}">${hm(m)}</button>`).join(''):`<span class="none">${t('noneT')}</span>`})()}</div><div class="bt">${SL.map((m,i)=>{if(m===780||m===810)return `<i class="c l" style="--i:${i}"></i>`;if(slotFree(d.id,bd,m))return `<button class="c f" style="--i:${i}" data-act="slot" data-doc="${d.id}" data-k="${bd}" data-m="${m}" aria-label="${d.n}, ${hm(m)}"><span>${hm(m)}</span></button>`;return `<i class="c ${isT&&m<=mins?'p':'t'}" style="--i:${i}"></i>`}).join('')}</div></div>`}).join('');
+ if(firstBoard&&bio)bio.observe(el);
+ el.innerHTML=`<div class="bh"><span></span><span class="bnow">${isT&&w?`${t('nowW')} <b class="num">${p2(n.getHours())}:${p2(n.getMinutes())}</b>, ${t('waitAb')} <b class="num">${w.w} ${t('min')}</b>`:(openNow(n)?'':t('closed')+'. '+t('opens')+' '+nextOpen())}</span></div>
+ <div class="tabs">${days.map(k=>{const d=fromK(k);return `<button class="${k===bd?'on':''}" data-act="bday" data-k="${k}"><b>${k===dk(n)?t('today'):k===dk(addD(n,1))?t('tomorrow'):wd[d.getDay()]}</b>${lang==='lt'?['saus.','vas.','kov.','bal.','geg.','birž.','liep.','rugp.','rugs.','spal.','lapkr.','gruod.'][d.getMonth()]+' '+d.getDate()+' d.':d.getDate()+' '+d.toLocaleDateString('en-GB',{month:'short'})}</button>`}).join('')}</div>
+ <div class="bsc"><div class="bg"><div class="scale"><div></div><div>${[9,10,11,12,13,14,15,16,17,18,19,20].map(h=>`<span style="left:${(h-9)/11*100}%">${h}</span>`).join('')}</div></div>${rows}${pos!=null?`<span class="nowl" data-t="${p2(n.getHours())}:${p2(n.getMinutes())}" style="left:calc(var(--dc) + (100% - var(--dc)) * ${(pos/100).toFixed(4)})"></span>`:''}</div></div>
+ <div class="leg"><span><i class="f"></i>${t('lgF')}</span><span><i class="t"></i>${t('lgT')}</span><span><i class="l"></i>${t('lgL')}</span></div>`;
+ firstBoard=false}
+const TOOTH='<path class="w" d="M100 40C80 28 52 32 46 60c-6 28 8 52 12 80 3 20 8 36 18 36 12 0 10-36 24-36s12 36 24 36c10 0 15-16 18-36 4-28 18-52 12-80-6-28-34-32-54-20z"/>';
+const STAR=(x,y,r)=>`<path class="tf" d="M${x} ${y-r}q${r*.18} ${r*.82} ${r} ${r}q-${r*.82} ${r*.18}-${r} ${r}q-${r*.18}-${r*.82}-${r}-${r}q${r*.82}-${r*.18} ${r}-${r}z"/>`;
+const ART={kar:TOOTH+'<circle class="tf" cx="120" cy="80" r="11"/><circle class="t" cx="120" cy="80" r="24"/>',
+end:TOOTH+'<path class="t" d="M84 78c-2 30-8 56-9 86M116 78c2 30 8 56 9 86"/><circle class="tf" cx="100" cy="72" r="7"/>',
+bal:TOOTH+STAR(160,44,17)+STAR(36,112,11)+STAR(150,128,8),
+chi:TOOTH+'<circle class="t" cx="152" cy="50" r="26"/><path class="t" d="M152 37v26M139 50h26"/>',
+pie:'<g transform="translate(-14 30) scale(.78)">'+TOOTH+'</g><g transform="translate(96 70) scale(.52)">'+TOOTH.replace('class="w"','class="t"')+'</g>'+STAR(150,52,12),
+per:TOOTH+'<path class="t" d="M14 122q21-22 43 0t43 0 43 0 43 0"/>',
+pro:'<g transform="translate(0 14)">'+TOOTH+'</g><path class="t" d="M52 46c4-22 28-28 48-16 20-12 44-6 48 16" stroke-dasharray="1 13"/><path class="t" d="M100 2v14M92 9l8 8 8-8"/>',
+kon:'<g transform="translate(-22 14) scale(.9)">'+TOOTH+'</g><path class="t" d="M118 24h50a10 10 0 0 1 10 10v28a10 10 0 0 1-10 10h-22l-14 13v-13h-14a10 10 0 0 1-10-10V34a10 10 0 0 1 10-10z"/><path class="t" d="M126 42h34M126 55h22"/>'};
+let curSv='kon';
+function svPanel(id,quiet){curSv=id;const s=sv(id),L=lang==='lt'?0:1,el=$('#xsp');if(!el)return;document.querySelectorAll('.xsr').forEach(b=>b.classList.toggle('on',b.dataset.sv===id));
+ el.innerHTML=`<div class="xsw"><div class="xsi"><svg viewBox="0 0 200 200" aria-hidden="true">${ART[id]}</svg></div><h3>${s.n[L]}</h3><p>${s.d[L]}</p></div><div class="xsf"><span>${t('abt')} ${s.m} ${t('min')}</span><button class="btn w" data-act="book" data-sv="${id}">${t('reg')}</button></div>`;
+ if(!quiet){el.classList.remove('sw');void el.offsetWidth;el.classList.add('sw')}}
+document.addEventListener('mouseover',e=>{const b=e.target.closest('.xsr');if(b&&b.dataset.sv!==curSv&&matchMedia('(min-width:901px)').matches)svPanel(b.dataset.sv)});
+const xio=matchMedia('(prefers-reduced-motion: reduce)').matches?null:new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){xio.unobserve(x.target);x.target.classList.add('in')}}),{rootMargin:'0px 0px -10% 0px',threshold:.1});
+if(xio)document.documentElement.classList.add('mo');
+function xreveal(){if(!xio)return;document.querySelectorAll('.xr').forEach((el,i)=>{el.style.transitionDelay=([...el.parentElement.children].filter(c=>c.classList.contains('xr')).indexOf(el)*.09)+'s';xio.observe(el)})}
+function render(){
+ const L=lang==='lt'?0:1;
+ document.documentElement.lang=lang;$('#lgb').innerHTML=lang==='lt'?'<b>LT</b><span>EN</span>':'<span>LT</span><b>EN</b>';$('#telL').textContent=t('telL');$('#uadr').textContent='Vytauto pr. 43A, Kaunas';$('#madr').textContent='Vytauto pr. 43A, Kaunas. '+t('hrs');
+ $('#demo').textContent=t('demo');$('#hb').textContent=t('bookS');$('#mb').textContent=t('book');$('#mvl').textContent=t('my');
+ $('#nav').innerHTML=[['team','nTeam'],['services','nPrice'],['times','frH'],['tlk','nTlk'],['reviews','nRev'],['contact','n5']].map(a=>`<a href="#${a[0]}" data-sec="${a[0]}">${t(a[1])}</a>`).join('');$('#mnav').innerHTML=$('#nav').innerHTML+`<button data-act="visits">${t('my')}</button>`;
+ const days=lang==='lt'?['Pirmadienis','Antradienis','Trečiadienis','Ketvirtadienis','Penktadienis','Šeštadienis','Sekmadienis']:['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday'],td=(now().getDay()+6)%7;
+ const MAPQ='Vytauto+pr.+43A%2C+Kaunas';
+ $('#app').innerHTML=`
+<section class="zh" id="top1"><img class="zhi" src="img/p23a0.jpg" alt=""><div class="wrap zhw"><div class="zht"><h1>${t('h1')}</h1><p>${t('heroP')}</p><div class="acts"><button class="btn w" data-act="book">${t('book')}</button><a class="ztel" href="tel:+37062076494">+370 620 76494</a></div></div></div><svg class="zcv" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0C360 150 1080 150 1440 0V120H0z" fill="#fff"/></svg></section>
+
+<div class="zof"><div class="wrap zog">
+<button class="zo xr" data-act="book" data-sv="rnt"><small>${t('o1s')}</small><b>9 €</b><h3>${t('o1h')}</h3><p>${t('o1p')}</p></button>
+<button class="zo xr" data-act="book" data-sv="hig"><small>${t('o2s')}</small><b>59 €</b><h3>${t('o2h')}</h3><p>${t('o2p')}</p></button>
+<a class="zo e xr" href="#urgent"><small>${t('o3s')}</small><b>${t('o3b')}</b><h3>${t('o3h')}</h3><p>${t('o3p')}</p></a>
+</div></div>
+
+<section class="zsec zem" id="urgent"><div class="wrap zeg"><div><h2>${t('emH')}</h2><p>${t('emP')}</p><a class="zcall" href="tel:+37062076494"><i><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></i><span><small>${t('callL')}</small>+370 620 76494</span></a></div>
+<div class="zef xr"><div><b>${t('e1b')}</b><span>${t('e1')}</span></div><div><b>${t('e2b')}</b><span>${t('e2')}</span></div><div><b>+50 %</b><span>${t('e3')}</span></div><p>${t('eNt')}</p></div></div></section>
+
+<section class="zsec" id="team"><div class="wrap"><div class="zhead"><h2>${t('tmH')}</h2><p class="zlead">${t('tmP')}</p></div>
+<div class="ztg">${DOC.map(d=>`<article class="ztc xr"><div class="zav">${d.ini}</div><h3>${d.n}</h3><div class="role">${t(d.r)}</div>${d.id==='ai'?`<blockquote>${t('qA')}<cite>${t('qAc')}</cite></blockquote>`:`<p>${t(d.id==='jo'?'bJ':'bG')}</p>`}<div class="zch">${d.sp.map(x=>`<span>${x[L]}</span>`).join('')}</div><dl><div><dt>${t('lic')}</dt><dd>${d.l}</dd></div><div><dt>${t('nextF')}</dt><dd id="nf-${d.id}"></dd></div></dl><button class="btn sm" data-act="book" data-doc="${d.id}">${t('bookWith')}</button></article>`).join('')}</div></div></section>
+
+<section class="zsec zs" id="services"><div class="wrap"><div class="zhead"><h2>${t('svH')}</h2><p class="zlead">${t('svP')}</p></div>
+<div class="zsg"><div class="zpl">${SV.filter(x=>x.pr).map(x=>`<button class="zpr" data-act="book" data-sv="${x.id}"><span class="n">${x.n[L]}<small>${x.d[L]}</small></span><i></i><span class="p"><small>${t(x.pr[0])}</small>${x.pr[1]}</span></button>`).join('')}</div>
+<div class="zot xr"><h3>${t('otH')}</h3>${SV.filter(x=>!x.pr).map(x=>`<button class="zor" data-act="book" data-sv="${x.id}"><span>${x.n[L]}</span><small>${DOC.find(d=>d.sv.includes(x.id)).n}</small></button>`).join('')}<p>${t('otN')}</p><h3 style="margin-top:26px">${t('payH')}</h3><div class="zpay">${['pay1','pay2','pay3','pay4'].map(k=>`<span>${t(k)}</span>`).join('')}</div></div></div></div></section>
+
+<section class="sec" id="times"><div class="wrap"><h2>${t('frH')}</h2><p class="lead2">${t('frP')}</p><div class="board" id="board"></div><p class="fine">${t('sample')}</p></div></section>
+
+<section class="zsec zk" id="tlk"><div class="wrap"><div class="zkg"><div><h2>${t('kH')}</h2><p class="zlead">${t('kP')}</p><div class="zkb"><small>${t('kUp')}</small>1 910,49 €</div></div><div class="zkp xr" id="zkp"></div></div>
+<div class="zks">${[1,2,3].map(i=>`<div class="xr"><b>${i}</b><h3>${t('kS'+i)}</h3><p>${t('kS'+i+'p')}</p></div>`).join('')}</div>
+<div class="zkc"><span>${t('kC')}</span><button class="btn w" data-act="book" data-sv="pro">${t('kB')}</button></div></div></section>
+
+<section class="zn"><img src="img/p239f.jpg" alt="" loading="lazy"><div class="wrap zng"><div><b data-n="25"></b><span>${t('n1')}</span></div><div><b data-n="155"></b><span>${t('n2')}</span></div><div><b data-n="9880"></b><span>${t('n3')}</span></div><div><b data-n="8" data-s="+"></b><span>${t('n4')}</span></div></div></section>
+
+<section class="zsec" id="reviews"><div class="wrap"><div class="zhead"><h2>${t('rvH')}</h2>${t('rvN')?`<p class="zlead">${t('rvN')}</p>`:''}</div>
+<div class="zrg">${REV.map(r=>`<div class="zrv xr"><p>${r[0]}</p><div class="zw">${r[1]}${r[2]?`<small>${r[2]}</small>`:''}</div></div>`).join('')}</div></div></section>
+
+<section class="zsec zg" id="gallery"><div class="wrap"><div class="zhead"><h2>${t('gH')}</h2><p class="zlead">${t('gP')}</p></div>
+<div class="zgg">${[['p239f','g1'],['p2380','g2'],['p2271','g3'],['p2315','g4'],['p239b','g5'],['p2398','g6'],['p2285','g7']].map(g=>`<button class="${g[1]} xr" data-act="lb" data-src="img/${g[0]}.jpg" aria-label="${t('gH')}"><img src="img/${g[0]}.jpg" alt="Tavo šypsena"></button>`).join('')}</div></div></section>
+
+<section class="zcta"><svg viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0H1440C1080 150 360 150 0 0z" fill="#F6F3EE"/></svg><div class="wrap"><h2>${t('cH')}</h2><p>${t('cP')}</p><div class="acts" style="justify-content:center"><button class="btn w" data-act="book">${t('book')}</button><a class="ztel" href="tel:+37062076494">+370 620 76494</a></div></div></section>
+
+<section class="zsec" id="contact"><div class="wrap zcg"><div><h2>${t('ctK')}</h2><p class="zad"><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=${MAPQ}">Vytauto pr. 43A,<br>Kaunas</a></p><div class="zcl"><a href="tel:+37062076494">+370 620 76494</a><a href="mailto:info@tavosypsena.lt">info@tavosypsena.lt</a></div>
+<div class="hw">${days.map((d,i)=>`<div class="${i>4?'off':i===td?'td':''}"><span>${d}${i<5?` <small>${t('lun')}</small>`:''}</span><b>${i>4?t('emg'):'9:00–20:00'}</b></div>`).join('')}</div>
+<div class="zar"><div><h4>${t('arT')}</h4><p>${t('arTp')}</p></div><div><h4>${t('arC')}</h4><p>${t('arCp')}</p></div></div></div>
+<div class="xcr"><div class="xmap"><iframe title="Tavo šypsena" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=${MAPQ}&z=16&output=embed"></iframe><a class="btn sm" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=${MAPQ}">${t('mapO')}</a></div><form class="cf" id="cf"><h3>${t('fH')}</h3><div class="f2"><div class="field"><label>${t('fn')}</label><input required name="a" autocomplete="given-name"></div><div class="field"><label>${t('ln')}</label><input required name="b" autocomplete="family-name"></div></div><div class="field"><label>${t('em')}</label><input required type="email" name="c" autocomplete="email"></div><div class="field"><label>${t('msg')}</label><textarea required name="d" rows="3"></textarea></div><button class="btn" type="submit">${t('send')}</button><p class="note">${t('demoN')}</p></form></div></div></section>`;
+ $('#ft').innerHTML=`<div class="wrap"><div class="fg"><div><div class="fbig">Tavo<br>šypsena.</div><p class="zfa">${t('fAb')}</p></div><div><h4>${t('wh')}</h4><p>${t('hrs')}<br>${t('wk')}</p></div><div><h4>${t('n5')}</h4><p><a href="tel:+37062076494">+370 620 76494</a><a href="mailto:info@tavosypsena.lt">info@tavosypsena.lt</a>Vytauto pr. 43A, Kaunas</p><h4 style="margin-top:18px">${t('fReq')}</h4><p>${t('fCo')} 302803919<br>${t('fLi')} 2142</p></div></div><div class="fb"><span>© 2026 Tavo šypsena. ${t('cpr')}</span><span>${t('by')} <b>Oaklines</b></span></div></div>`;
+ tlkDraw();xreveal();live();drawVisits();counts();
+}
+function live(){if(!$('#board'))return;board();{const n=now(),o=openNow(n);$('#od').className='od'+(o?' on':'');$('#ost').textContent=o?t('open')+' '+t('until')+' 20:00':t('closed')+'. '+t('opens')+' '+nextOpen()}
+ DOC.forEach(d=>{const f=nextFree(d.id,30),e=$('#nf-'+d.id);if(e)e.textContent=f?dayLabel(f.date)+' '+hm(f.time):'–'});
+}
+/* ---------- booking wizard ---------- */
+let B={step:1,sv:null,doc:null,date:null,time:null,assigned:null,f:{},edit:null,done:null};
+function openWz(o){o=o||{};closeMenu();B={step:1,sv:o.sv||null,doc:o.doc||null,date:null,time:null,assigned:null,f:B.f||{},edit:o.edit||null,done:null,pre:false,lock:!!o.doc&&!o.sv};
+ if(o.time!=null){B.date=o.date;B.time=o.time;B.assigned=o.doc;B.pre=true;B.step=1}
+ if(o.sv&&!o.doc){const el=DOC.filter(x=>x.sv.includes(o.sv));if(el.length===1){B.doc=el[0].id;B.step=3}else B.step=2}if(o.doc&&!o.sv)B.step=1;
+ if(o.edit){const v=visits.find(x=>x.id===o.edit);B.sv=v.sv;B.doc=v.doc;B.f={n:v.n,p:v.p,e:v.e,note:v.note,first:v.first,sms:v.sms,ok:true};B.step=3}
+ $('#dr').classList.remove('on');$('#wz').classList.add('on');$('#ov').classList.add('on');if(lenis)lenis.stop();wz()}
+function closeMenu(){if($('#mnu').classList.contains('on')){$('#mnu').classList.remove('on');$('#hd').classList.remove('mo');if(lenis)lenis.start()}}
+function closeAll(){closeMenu();$('#wz').classList.remove('on');$('#dr').classList.remove('on');$('#ov').classList.remove('on');if(lenis)lenis.start()}
+function slotsFor(key){const s=sv(B.sv);if(B.doc==='any')return freeAny(key,s.m,B.edit);const o={};freeFor(B.doc,key,s.m,B.edit).forEach(m=>o[m]=B.doc);return o}
+function wz(){const L=lang==='lt'?0:1,s=B.sv&&sv(B.sv),d=B.doc&&B.doc!=='any'?doc(B.doc):null,ad=B.assigned&&doc(B.assigned);
+ const steps=['w1','w2','w3','w4','w5'];
+ $('#wzs').innerHTML=`<h3>${t('wT')}</h3>${steps.map((k,i)=>`<button class="stp ${B.step===i+1?'on':B.step>i+1?'ok':''}" ${B.step>i+1&&B.step<5?`data-act="step" data-s="${i+1}"`:'disabled'}><i>${i+1}</i>${t(k)}</button>`).join('')}
+ <div class="sum">${s?`<div><span>${t('w1')}</span><b>${s.n[L]}</b></div><div><span>${t('dur')}</span><b>${s.m} ${t('min')}</b></div>`:''}${B.doc?`<div><span>${t('w2')}</span><b>${d?d.n:(ad?ad.n:t('any'))}</b></div>`:''}${B.date&&B.time!=null?`<div><span>${t('when')}</span><b>${dayLabel(B.date)}, ${hm(B.time)}</b></div>`:''}${!s?``:''}</div>`;
+ let h='',title='',foot='';
+ if(B.step===1){title=t('q_s');h=`<div class="opt">${SV.filter(x=>!B.lock||!B.doc||B.doc==='any'||doc(B.doc).sv.includes(x.id)).map(x=>`<button class="op ${B.sv===x.id?'on':''}" data-act="psv" data-id="${x.id}"><span class="si">${ic(x.ic,'sx')}</span><span><b>${x.n[L]}</b><small>${t('about0')} ${x.m} ${t('min')}</small></span></button>`).join('')}</div>`}
+ if(B.step===2){title=t('q_d');const an=nextFree(null,s.m);h=`<div class="opt" style="grid-template-columns:1fr"><button class="op ${B.doc==='any'?'on':''}" data-act="pdoc" data-id="any"><span class="si">${ic('user','sx')}</span><span><b>${t('any')}</b><small>${t('anyS')}${an?' · '+dayLabel(an.date)+' '+hm(an.time):''}</small></span></button>${DOC.filter(x=>x.sv.includes(B.sv)).map(x=>{const f=nextFree(x.id,s.m);return `<button class="op ${B.doc===x.id?'on':''}" data-act="pdoc" data-id="${x.id}"><img src="${x.img}" alt=""><span><b>${x.n}</b><small>${t(x.r)}<br>${t('nextF')}: ${f?dayLabel(f.date)+' '+hm(f.time):'–'}</small></span></button>`}).join('')}</div>`}
+ if(B.step===3){title=t('q_t');const n=now(),start=addD(n,-((n.getDay()+6)%7));const wd=lang==='lt'?['Pr','An','Tr','Kt','Pn','Št','Sk']:['Mo','Tu','We','Th','Fr','Sa','Su'];
+  if(!B.date){const f=B.doc==='any'?nextFree(null,s.m):nextFree(B.doc,s.m);if(f)B.date=f.date}
+  let cells='';for(let i=0;i<28;i++){const day=addD(start,i),key=dk(day),cnt=Object.keys(slotsFor(key)).length,dis=key<dk(n)||!isWork(day)||!cnt;cells+=`<button class="day ${B.date===key?'on':''} ${key===dk(n)?'td':''} ${cnt&&cnt<4?'few':''}" ${dis?'disabled':`data-act="pday" data-k="${key}"`}>${day.getDate()}<small>${cnt?cnt+' '+t('free'):''}</small></button>`}
+  const mo=d=>d.toLocaleDateString(lang==='lt'?'lt-LT':'en-GB',{month:'long',year:'numeric'});
+  const sl=B.date?slotsFor(B.date):{},ks=Object.keys(sl).map(Number).sort((a,b)=>a-b);
+  const grp=(lab,a,b)=>{const all=SL.filter(m=>m>=a&&m<b&&m!==780&&m!==810);return `<div class="tg"><h4>${ic('clock')}${lab}</h4><div class="ts">${all.map(m=>`<button class="tm ${B.time===m?'on':''}" ${m in sl?`data-act="ptime" data-m="${m}"`:'disabled'}>${hm(m)}</button>`).join('')}</div></div>`};
+  h=`<div class="mo">${mo(start)}${mo(start)!==mo(addD(start,27))?' – '+mo(addD(start,27)):''}</div><div class="cal">${wd.map(x=>`<span>${x}</span>`).join('')}${cells}</div>${B.date?`<div class="mo" style="margin-top:16px">${fullDate(B.date)}</div>${ks.length?grp(t('am'),540,780)+grp(t('pm'),840,1020)+grp(t('ev'),1020,1200):`<p class="note">${t('noSl')}</p>`}`:''}`}
+ if(B.step===4){title=t('q_f');const f=B.f;h=`<div class="f2"><div class="field" id="fN"><label>${t('fn')} ${lang==='lt'?'ir pavardė':'and last name'}</label><input id="iN" value="${esc(f.n||'')}" autocomplete="name"><em>${t('eN')}</em></div><div class="field" id="fP"><label>${t('tel')}</label><input id="iP" type="tel" value="${esc(f.p||'')}" placeholder="+370 6XX XXXXX" autocomplete="tel"><em>${t('eP')}</em></div></div><div class="field" id="fE"><label>${t('em')}</label><input id="iE" type="email" value="${esc(f.e||'')}" autocomplete="email"><em>${t('eE')}</em></div><div class="field"><label>${t('noteL')}</label><textarea id="iT" rows="2">${esc(f.note||'')}</textarea></div><label class="chk"><input type="checkbox" id="iF" ${f.first?'checked':''}>${t('first')}</label><label class="chk"><input type="checkbox" id="iS" ${f.sms!==false?'checked':''}>${t('sms')}</label><div class="field" id="fA" style="margin:0"><label class="chk"><input type="checkbox" id="iA" ${f.ok?'checked':''}>${t('agree')}</label><em>${t('eA')}</em></div><p class="note">${t('demoN')}</p>`}
+ if(B.step===5){const v=B.done,vd=doc(v.doc);title='';h=`<div class="okb"><div class="tick"><svg viewBox="0 0 24 24"><path d="M5 12.5l5 5 9-10"/></svg></div><h2>${t('okH')}</h2><p style="color:var(--soft)">${t('okP')}</p><div class="tk"><div><span>${t('code')}</span><b class="code">${v.code}</b></div><div><span>${t('w1')}</span><b>${sv(v.sv).n[L]}</b></div><div><span>${t('w2')}</span><b>${vd.n}</b></div><div><span>${t('when')}</span><b>${fullDate(v.date)}, ${hm(v.time)}–${hm(v.time+v.dur)}</b></div><div><span>${t('where')}</span><b>Vytauto pr. 43A, Kaunas</b></div></div><p class="note" style="max-width:470px;margin:14px auto 0">${ic('bulb')} ${t('early')}</p></div>`}
+ $('#wzt').textContent=title;$('#wzc').innerHTML=h;$('#wzc').scrollTop=0;
+ if(B.step===5)foot=`<button class="btn ghost" data-act="ics">${ic('cal')}${t('ics')}</button><button class="btn" data-act="visits">${t('seeMy')}</button>`;
+ else{const can=B.step===1?!!B.sv:B.step===2?!!B.doc:B.step===3?B.time!=null:true;foot=`${B.step>1?`<button class="btn ghost" data-act="wback">${t('back')}</button>`:'<span></span>'}<button class="btn" data-act="wnext" ${can?'':'disabled'}>${B.step===4?t('confirm'):t('next')}</button>`}
+ $('#wzf').innerHTML=foot}
+function submit(){const n=$('#iN').value.trim(),p=$('#iP').value.trim(),e=$('#iE').value.trim(),a=$('#iA').checked;
+ B.f={n,p,e,note:$('#iT').value.trim(),first:$('#iF').checked,sms:$('#iS').checked,ok:a};
+ const eN=n.length<2,eP=!/^[+\d][\d\s()-]{6,}$/.test(p),eE=e&&!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(e);
+ $('#fN').classList.toggle('err',eN);$('#fP').classList.toggle('err',eP);$('#fE').classList.toggle('err',!!eE);$('#fA').classList.toggle('err',!a);
+ if(eN||eP||eE||!a)return;
+ const s=sv(B.sv),d=B.doc==='any'?B.assigned:B.doc;let v;
+ if(B.edit){v=visits.find(x=>x.id===B.edit);Object.assign(v,{date:B.date,time:B.time,doc:d,dur:s.m,...B.f});toast(t('moved'))}
+ else{v={id:Date.now().toString(36),code:'TS-'+(1000+hash(n+B.date+B.time)%9000),sv:B.sv,doc:d,date:B.date,time:B.time,dur:s.m,...B.f};visits.push(v);toast(t('saved'))}
+ saveV();B.done=v;B.step=5;wz();live();drawVisits()}
+function ics(v){const s=sv(v.sv),d=fromK(v.date),f=m=>v.date.replace(/-/g,'')+'T'+hm(m).replace(':','')+'00';
+ const txt=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Tavo sypsena concept//LT','BEGIN:VEVENT','UID:'+v.id+'@tavosypsena-concept','DTSTAMP:'+new Date().toISOString().replace(/[-:]/g,'').split('.')[0]+'Z','DTSTART;TZID=Europe/Vilnius:'+f(v.time),'DTEND;TZID=Europe/Vilnius:'+f(v.time+v.dur),'SUMMARY:Geri Dantys: '+s.n[lang==='lt'?0:1],'LOCATION:Baltų pr. 75\\, Kaunas','DESCRIPTION:'+doc(v.doc).n+' · '+v.code,'BEGIN:VALARM','TRIGGER:-P1D','ACTION:DISPLAY','DESCRIPTION:Geri Dantys','END:VALARM','END:VEVENT','END:VCALENDAR'].join('\r\n');
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([txt],{type:'text/calendar'}));a.download='geri-dantys-'+v.code+'.ics';document.body.appendChild(a);a.click();a.remove()}
+/* ---------- my visits ---------- */
+function drawVisits(){const n=now(),L=lang==='lt'?0:1;$('#drt').textContent=t('my');
+ const up=visits.filter(v=>fromK(v.date).getTime()+v.time*6e4+v.dur*6e4>n.getTime());$('#mvn').textContent=up.length||'';
+ const list=[...visits].sort((a,b)=>(a.date+p2(a.time/30)).localeCompare(b.date+p2(b.time/30)));
+ $('#drb').innerHTML=list.length?list.map(v=>{const st=fromK(v.date).getTime()+v.time*6e4,diff=st-n.getTime(),past=diff+v.dur*6e4<0,d=Math.floor(diff/864e5),h=Math.floor(diff%864e5/36e5),m=Math.floor(diff%36e5/6e4);
+  let trk='';if(!past&&v.date===dk(n)&&diff>0&&openNow(n)){const bf=Math.min(4,Math.max(0,Math.ceil(diff/6e4/35))),late=hash(v.id+n.getHours())%3===0?5+hash(v.id)%8:0;trk=`<div class="trk"><b>${t('trk')}</b><br>${t('before')}: <b>${bf}</b><br>${t('start')}: <b>${hm(v.time+late)}</b><br><small>${late?t('late')+' '+late+' '+t('lateB'):t('onTime')}</small></div>`}
+  return `<div class="vc ${past?'past':''}"><h4>${sv(v.sv).n[L]}</h4><small>${doc(v.doc).n} · ${v.code}</small><div class="when">${fullDate(v.date)}, ${hm(v.time)}</div>${past?`<small>${t('past')}</small>`:`<span class="cd">${ic('clock')}${t('inT')} ${d>0?d+' '+t('d')+' ':''}${h>0||d>0?h+' '+t('h')+' ':''}${d>0?'':m+' '+t('min')}</span>${trk}<div class="ac"><button class="btn ghost sm" data-act="ics" data-id="${v.id}">${t('ics')}</button><button class="btn ghost sm" data-act="resch" data-id="${v.id}">${t('resch')}</button><button class="btn ghost sm" data-act="cancel" data-id="${v.id}" style="color:var(--red)">${t('cancel')}</button></div>`}</div>`}).join(''):`<div class="empty"><h4>${t('noV')}</h4><p>${t('noVp')}</p><br><button class="btn" data-act="book">${t('book')}</button></div>`}
+/* ---------- events ---------- */
+function toast(m){const e=$('#toast');e.textContent=m;e.classList.add('on');clearTimeout(toast.t);toast.t=setTimeout(()=>e.classList.remove('on'),2400)}
+document.addEventListener('click',e=>{const a=e.target.closest('[data-act]');if(!a)return;const d=a.dataset;
+ switch(d.act){
+  case'book':openWz({sv:d.sv,doc:d.doc});break;
+  case'tlk':tlkC=d.k;tlkDraw();break;
+  case'lb':{const l=$('#lb');l.querySelector('img').src=d.src;l.classList.add('on');break}
+  case'lbx':$('#lb').classList.remove('on');break;
+  case'close':closeAll();break;
+  case'svpick':if(matchMedia('(max-width:900px)').matches)openWz({sv:d.sv});else svPanel(d.sv);break;
+  case'menu':{const o=$('#mnu').classList.toggle('on');$('#hd').classList.toggle('mo',o);if(lenis)o?lenis.stop():lenis.start();break}
+  case'lang':lang=lang==='lt'?'en':'lt';try{localStorage.setItem('ts_lang',lang)}catch(x){}render();if($('#wz').classList.contains('on'))wz();break;
+  case'visits':closeMenu();$('#wz').classList.remove('on');drawVisits();$('#dr').classList.add('on');$('#ov').classList.add('on');if(lenis)lenis.stop();break;
+  case'psv':B.sv=d.id;{const el=DOC.filter(x=>x.sv.includes(d.id));if(B.pre){B.pre=false;if(freeFor(B.doc,B.date,sv(d.id).m).includes(B.time))B.step=4;else{B.time=null;B.step=3;toast(t('longer'))}}else{B.date=B.time=null;B.assigned=null;if(B.doc&&B.doc!=='any'&&!el.some(x=>x.id===B.doc))B.doc=null;if(B.doc==='any'&&el.length===1)B.doc=null;if(!B.doc&&el.length===1)B.doc=el[0].id;B.step=B.doc?3:2}}wz();break;
+  case'slot':openWz({doc:d.doc,date:d.k,time:+d.m});break;
+  case'bday':bd=d.k;board();break;
+  case'pdoc':B.doc=d.id;B.date=B.time=null;B.assigned=null;B.step=3;wz();break;
+  case'pday':B.date=d.k;B.time=null;wz();break;
+  case'ptime':B.time=+d.m;B.assigned=slotsFor(B.date)[B.time];wz();break;
+  case'step':B.step=+d.s;wz();break;
+  case'wback':B.step--;wz();break;
+  case'wnext':if(B.step===4)submit();else{B.step++;wz()}break;
+  case'ics':ics(d.id?visits.find(v=>v.id===d.id):B.done);break;
+  case'resch':openWz({edit:d.id});break;
+  case'cancel':visits=visits.filter(v=>v.id!==d.id);saveV();drawVisits();live();toast(t('canc'));break;
+  case'top':lenis?lenis.scrollTo(0,{duration:1.1}):scrollTo({top:0,behavior:'smooth'});break;
+ }});
+document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a)return;const el=document.querySelector(a.getAttribute('href'));if(!el)return;e.preventDefault();closeMenu();const y=el.getBoundingClientRect().top+scrollY-70;lenis?lenis.scrollTo(y,{duration:1.1}):scrollTo({top:y,behavior:'smooth'})});
+document.addEventListener('submit',e=>{if(e.target.id==='cf'){e.preventDefault();e.target.reset();toast(t('sent'))}});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){closeAll();$('#lb').classList.remove('on')}});
+document.addEventListener('input',e=>{const f=e.target.closest('.field.err');if(f)f.classList.remove('err')});
+/* ---------- motion ---------- */
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const lenis=(!RM&&window.Lenis)?new Lenis({lerp:.09}):null;
+if(lenis){const raf=x=>{lenis.raf(x);requestAnimationFrame(raf)};requestAnimationFrame(raf)}
+const io=RM?null:new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){io.unobserve(x.target);x.target.classList.add('in');setTimeout(()=>{x.target.classList.remove('rv','in');x.target.style.transitionDelay=''},1400)}}),{rootMargin:'0px 0px -8% 0px',threshold:.06});
+function reveal(){document.querySelectorAll('.rv').forEach(el=>{if(!io){el.classList.remove('rv');return}const sib=[...el.parentElement.children].filter(c=>c.classList.contains('rv'));el.style.transitionDelay=(sib.indexOf(el)%4)*0.08+'s';io.observe(el)})}
+function spy(){$('#hd').classList.toggle('s',scrollY>40);let cur='';document.querySelectorAll('#nav a').forEach(a=>{const el=document.getElementById(a.dataset.sec);if(el&&el.getBoundingClientRect().top<innerHeight*.4)cur=a.dataset.sec});document.querySelectorAll('#nav a,#mnav a').forEach(a=>a.classList.toggle('on',a.dataset.sec===cur))}
+addEventListener('scroll',spy,{passive:true});
+render();setInterval(()=>{live();if($('#dr').classList.contains('on'))drawVisits()},30000);
+(function(){const t0=performance.now(),pre=$('#pre');let fin=false;if(lenis)lenis.stop();
+ function go(){if(fin)return;fin=true;setTimeout(()=>{pre.classList.add('out');document.body.classList.add('ready');if(lenis&&!$('#ov').classList.contains('on'))lenis.start();setTimeout(()=>pre.remove(),1100)},Math.max(0,1200-(performance.now()-t0)))}
+ const im=new Image();im.onload=im.onerror=go;im.src='img/p23a0.jpg';setTimeout(go,3200)})();
+</script>
+</body>
+</html>
